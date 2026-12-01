@@ -1,10 +1,10 @@
 {
-  "version": "0.0.5p",
+  "version": "0.0.6p",
   "files": [
     {
       "path": "data/patterns_dll/6HP26A.dll",
-      "sha256": "acbefe5d782b62c1f19abcbb770788cab5a34fe8784dd0cd7f66b6fe1908fe96",
-      "size": 712749
+      "sha256": "3c46ea6ea430a605ec544d73549598aeccbc05135518c56f1ce73f80c8ab9e79",
+      "size": 758309
     },
     {
       "path": "data/patterns_dll/7GTRONIC.dll",
@@ -13,13 +13,13 @@
     },
     {
       "path": "data/patterns_dll/8GMF.dll",
-      "sha256": "e02cbeaa762de1c7192e20a59969c21b8580396893484378f41c6e41bc168eee",
-      "size": 415252
+      "sha256": "8c700b3df9683d651f566e6b26abcdad3164c9ac88e114e520828bcfcf0b68d9",
+      "size": 321858
     },
     {
       "path": "data/patterns_dll/8HP45.dll",
-      "sha256": "058286adc3abc75f55d5b0cfe740801468cb2d583902fd9040e326640854bddf",
-      "size": 270437
+      "sha256": "dfb6ff15ee54fb135a5c3b0e61c3268f29a2aacb2e79250e8ff03ae48dc7d01b",
+      "size": 1596877
     },
     {
       "path": "data/patterns_dll/8HP70.dll",
@@ -28,58 +28,83 @@
     },
     {
       "path": "data/patterns_dll/CM2150E.dll",
-      "sha256": "74b429f36d6b32cf316a2f98800d090ade7a00837811e336c209a319a6e007a2",
-      "size": 378781
+      "sha256": "9d63942190805eea2e5eaa3ed3be53881563d8f1bad63fe32fa4aa2662ba78e1",
+      "size": 670046
     },
     {
       "path": "data/patterns_dll/CRD3.dll",
-      "sha256": "99668243871b3812101ffbf62e547c0f67ee89f738ada2455241662f244cd87c",
-      "size": 138739
+      "sha256": "60dcb9540b1deb6b5cd8ea571bb6707ebd667980b19cc531ba6d9d9c06077a98",
+      "size": 2095532
     },
     {
       "path": "data/patterns_dll/CRD646.dll",
-      "sha256": "f57f708c9eaa27dc26bad5e7157d0b6a41afaefde32d54021e863c3af6a45ab0",
-      "size": 716187
+      "sha256": "123ead626c76249db72673b8d522717d3fd3c49b79fdd0cd3e2696e2c79a3c85",
+      "size": 500162
+    },
+    {
+      "path": "data/patterns_dll/DCM1.dll",
+      "sha256": "2b6052178c5418885d2c16cc7b581529d1b2df4ac2a864187ad994f98f93885f",
+      "size": 170263
+    },
+    {
+      "path": "data/patterns_dll/DCM35.dll",
+      "sha256": "1ac971b874b44220d0da96bfbaaa8427a97b919665a9c57be927ff607af75cde",
+      "size": 2991575
     },
     {
       "path": "data/patterns_dll/DCM37.dll",
-      "sha256": "d16eb8ebd2103e033e7c8734bec6dab271bd36fb8ceb5e061b7c1f8021487366",
-      "size": 149142
+      "sha256": "cda43604ed363c86129415dcea0ae125d715102ee5ed60b3b6c418c41c45f326",
+      "size": 742514
+    },
+    {
+      "path": "data/patterns_dll/DCM6.dll",
+      "sha256": "721f938a545fcfdda6db0abd97f7ac2e367dc84c2ca73f89b10fe83ee8f4237b",
+      "size": 1534403
     },
     {
       "path": "data/patterns_dll/DCM61.dll",
-      "sha256": "723debd113efc89ec6c83ffc9e3240bc0ffda09149a4f4e6dd005913b2a20521",
-      "size": 2727104
+      "sha256": "279d1484d38a3152b0ef27944a1dc87f9b92bcbbd4eb5ef0fddf5f42dd9a7347",
+      "size": 2020609
     },
     {
       "path": "data/patterns_dll/DCM62.dll",
-      "sha256": "0785f414c1ee26a131b6dc99c9ed4618a1dcf3f2d5c8c88dbadc159c13fce660",
-      "size": 1909789
+      "sha256": "60f25c08f8db2607136dd6bd3633dc89a13316dce063b6ff093a0e0f65d89a88",
+      "size": 3641809
     },
     {
       "path": "data/patterns_dll/DELCO.dll",
-      "sha256": "ebccc75a41ba2da0407c70d66f0df02917c7f89c359354e36f7996ee9b68998e",
-      "size": 2771940
+      "sha256": "6616275c001b02b245bd62848add86beec49d1b0bd1aa8e360163e950a64b2c7",
+      "size": 4445097
     },
     {
       "path": "data/patterns_dll/DL382.dll",
-      "sha256": "42503269d456a2bf48b9b2dedd7bd177a2e03568bf15f4965c12b5d67846f1ae",
-      "size": 523122
+      "sha256": "545e2eaac12517ebdfeca19b17b2d5633a8b98a5067c969a01c28c98e2faf371",
+      "size": 506411
     },
     {
       "path": "data/patterns_dll/DL800.dll",
-      "sha256": "da81c325ad6a71c229faf96891de03d95ecb166dde40c45fa52ac441055f68c8",
-      "size": 33471
+      "sha256": "84b38171b69e3cb87edfcac5784a9e7220b3e6bee8dc105e0acd33b11ce92758",
+      "size": 50212
+    },
+    {
+      "path": "data/patterns_dll/DMEMSD87.dll",
+      "sha256": "b1f9ac4f020a431a30f52f16fa51f3121ca8fee9ff4ef6f68af538709eaf441c",
+      "size": 1872671
+    },
+    {
+      "path": "data/patterns_dll/DMEMSV90.dll",
+      "sha256": "baf4459688124bc485e8686228a88cd04fc645e4087f47fa7855cff6f1300fe0",
+      "size": 422653
     },
     {
       "path": "data/patterns_dll/DQ200.dll",
-      "sha256": "f27efdaca8672503f2039b4641101bc81aba6feb3e47f5bf64aa876133219200",
-      "size": 400367
+      "sha256": "57b0753de46488324c6a35db4421797eccb89afbc8cb6c7a8e05c6a37e608747",
+      "size": 509711
     },
     {
       "path": "data/patterns_dll/DQ250.dll",
-      "sha256": "4d9943021d6e95c269a11fc0fb81245880e1ce685acb587564cdccb9025ed84b",
-      "size": 342547
+      "sha256": "ae8a0700837d4559c1061ff068c139c491bc763e33a2edf96fa5bf43c16909e9",
+      "size": 737713
     },
     {
       "path": "data/patterns_dll/DQ381.dll",
@@ -88,13 +113,13 @@
     },
     {
       "path": "data/patterns_dll/DQ500.dll",
-      "sha256": "85868a94298a71c17dba1c61f2541454d52cebd13ee2f6de44416084783f1a1a",
-      "size": 30258
+      "sha256": "4bd9a6a6392ab8ca5b88d9a9f887708eed7b8cee4696cdadbabd5c7df3eb2079",
+      "size": 702914
     },
     {
       "path": "data/patterns_dll/EBDT.dll",
-      "sha256": "367986ee01bd4dfdbc58f0ff7962a9b98240ccfdcfc0d7319172971e56e3045f",
-      "size": 1477982
+      "sha256": "8504396add8ab325ec842789fa93c3a0bded8883f3174aeaa5ebb1aa6caba0b5",
+      "size": 1086266
     },
     {
       "path": "data/patterns_dll/EDC15.dll",
@@ -102,24 +127,34 @@
       "size": 194985
     },
     {
+      "path": "data/patterns_dll/EDC15C.dll",
+      "sha256": "d713a2ebd0c83491fd540293b0e91fe52eee7fbc50ea0d95ac9cd4315cd54d3b",
+      "size": 106232
+    },
+    {
       "path": "data/patterns_dll/EDC15C06.dll",
-      "sha256": "07c1d52867c44fbeec43299c9513c6dad0728742461b48665dcd151c118bde61",
-      "size": 34459
+      "sha256": "a8173cf9fe0755b68043c1fb8864e875892516cd9add88c07763d225090413e7",
+      "size": 26697
+    },
+    {
+      "path": "data/patterns_dll/EDC15C2.dll",
+      "sha256": "cc022fe7d7c92eed145d9114e251e6a5dc98339ec0b91dc66fca76f2199251f4",
+      "size": 147579
     },
     {
       "path": "data/patterns_dll/EDC15C4.dll",
-      "sha256": "ab54e8e9de86358cdf5ebc5adb35787b699b7b98b963d815940f35bcd2ea1815",
-      "size": 468075
+      "sha256": "f8ed1c1b3f9b5560705586f434652586e1a9bc761f2e98f98f97879e55f773a8",
+      "size": 271607
     },
     {
       "path": "data/patterns_dll/EDC15C7.dll",
-      "sha256": "9955a15d9ec37a08d94ca86404d288efdb17d7068e36d05128de41a070dac439",
-      "size": 219175
+      "sha256": "dc2476bf67b7f9cfd657ebedbcf9b9e66f6fab4b2f9f7cb470af9ee3994ee741",
+      "size": 140261
     },
     {
       "path": "data/patterns_dll/EDC15P.dll",
-      "sha256": "39622300f74b2439b6ff520f847aa06f1fb04042b698e69df52853f07eb88034",
-      "size": 573881
+      "sha256": "f6559b1125116a32c0d3225788cc7f9e67930717dd96e1e0cef782cfeaa72496",
+      "size": 305407
     },
     {
       "path": "data/patterns_dll/EDC16.dll",
@@ -128,8 +163,8 @@
     },
     {
       "path": "data/patterns_dll/EDC16C31.dll",
-      "sha256": "578f2b5ef998aade6a7d5caae58e46fa5dbbc6c5d125ea466f0aa95ffb619410",
-      "size": 1218589
+      "sha256": "5a424644d86c2bd2ef52635eba0245b5dc76dae2c7d2422054d701b090ab6927",
+      "size": 1820409
     },
     {
       "path": "data/patterns_dll/EDC16C31270CDI.dll",
@@ -138,13 +173,13 @@
     },
     {
       "path": "data/patterns_dll/EDC16C35.dll",
-      "sha256": "c68f588e59ba5e6ed8b43cef25d31ad6b3b927b8bbce998c833f5240ff1ceb21",
-      "size": 1160790
+      "sha256": "def9095e9137804d7c66b666ef82d1ba3df04959f9ba3b19f44c4b07695a6e90",
+      "size": 1073729
     },
     {
       "path": "data/patterns_dll/EDC16C39.dll",
-      "sha256": "4952c7b1d2f856e67b480a507e9ea9f843db698a62762c465bbd8343b0e17566",
-      "size": 1380695
+      "sha256": "0587df81ec82ee2aca2a8aa04821e24c2caa16af48b87a24abd52acf7be5ac1a",
+      "size": 893509
     },
     {
       "path": "data/patterns_dll/EDC16C8.dll",
@@ -158,8 +193,8 @@
     },
     {
       "path": "data/patterns_dll/EDC16CP31.dll",
-      "sha256": "2f8cdd95e84e4a9cdfb584250f009656e1b33de4f5a9ce435111234f1c3e60a8",
-      "size": 580986
+      "sha256": "37bacf73f9d0a1b7eaaadb0387cbf5be5bcca87ecf9a297174d2c1b8dfcb8465",
+      "size": 501639
     },
     {
       "path": "data/patterns_dll/EDC16CP33.dll",
@@ -167,24 +202,34 @@
       "size": 68807
     },
     {
+      "path": "data/patterns_dll/EDC16CP33RENAULT2.dll",
+      "sha256": "d709ecd1e771912fdb318e7d47582896e6772fbf34c8d4a1c6bae0209cd397c4",
+      "size": 448452
+    },
+    {
       "path": "data/patterns_dll/EDC16CP34.dll",
-      "sha256": "dfce2c33f939de422977ea679c87db7be89874fa4adbdf18e90fcea0e64ca96d",
-      "size": 403547
+      "sha256": "b5ce6a515907f33a046ae423943ab7749318bfbc7408dfb333808a5b52b6c2be",
+      "size": 950274
+    },
+    {
+      "path": "data/patterns_dll/EDC16CP42.dll",
+      "sha256": "77ad3e2ee5899e673da1cd7cb81bccaa5dd4b750d9d19c8d1f0d264f719848b8",
+      "size": 525134
     },
     {
       "path": "data/patterns_dll/EDC16U.dll",
-      "sha256": "ad52361227896f568d3b54ff1449f3cb90a961b6b646edf77710fd4f793051c5",
-      "size": 358831
+      "sha256": "fe84f83c3fb6397f575b0cf75f6d282743c119084f90249ff173968d2f9362e1",
+      "size": 364424
     },
     {
       "path": "data/patterns_dll/EDC16U31.dll",
-      "sha256": "316ae2832b30050ebe4de7f0ec3007eb3c14276249591b4a64674905a2244ade",
-      "size": 1006922
+      "sha256": "a9fead1f1d8917801598a375cafe08ec0e44774be54b84ae2a538e1e8e2c63b7",
+      "size": 504461
     },
     {
       "path": "data/patterns_dll/EDC16U34.dll",
-      "sha256": "3926fc2583ff830cc091e7af79b5c23ff995fa09ab36e250fa5adbf9bbdb166f",
-      "size": 816762
+      "sha256": "c3780d1d0a0cd2c86137ec270c3d0214553195f914fab40ad9157822a5fbb4a8",
+      "size": 596804
     },
     {
       "path": "data/patterns_dll/EDC17.dll",
@@ -192,24 +237,39 @@
       "size": 295254
     },
     {
+      "path": "data/patterns_dll/EDC17C10.dll",
+      "sha256": "8321919f8729ceaa16d5507b066d334fb904cfb34640142965008ae869353a6e",
+      "size": 1291002
+    },
+    {
       "path": "data/patterns_dll/EDC17C41.dll",
-      "sha256": "221be08060ff42db1b1d2ec5ebf63eb4120667913f15e0673c8786e479805855",
-      "size": 1747258
+      "sha256": "e81f70e048ab65fd0dfe1421aa1f8bbb8d5d4498ffe0ae497c247220edf17b96",
+      "size": 1225243
     },
     {
       "path": "data/patterns_dll/EDC17C42.dll",
-      "sha256": "e813063479af306e3f66d7742796dead186139fde281d91e0c357f0a73b770a2",
-      "size": 1154872
+      "sha256": "4456fedc259d37202ab10be29c85321c31f9e43b82d538122060ff209505596a",
+      "size": 713212
+    },
+    {
+      "path": "data/patterns_dll/EDC17C43.dll",
+      "sha256": "47a1a2c1e74c87440f4fd1ea44229b5c5609d7cb28d39d00842621d2e7d55016",
+      "size": 827393
     },
     {
       "path": "data/patterns_dll/EDC17C46.dll",
-      "sha256": "48f560d5e3e066431f6e20a88ef9a06ca8204f24338ff46caf5b39043a4128ae",
-      "size": 1033680
+      "sha256": "948121e2759f8e2f6952f70a3303e9d90310f9d10215b940c110bb514cd14fd9",
+      "size": 1064073
     },
     {
       "path": "data/patterns_dll/EDC17C49.dll",
-      "sha256": "2ece2515f9819cbf70354b72540bcfe0e727d9970747a36202bc7f76ca2ebc8e",
-      "size": 1347484
+      "sha256": "c52de1f4af824f0173342daac864a72ee5d91600529fcf2e875c0704f65d2bef",
+      "size": 1955245
+    },
+    {
+      "path": "data/patterns_dll/EDC17C49C.dll",
+      "sha256": "d1bae44a7bfe4a043e73b0be1b418276c2513641cbb2b1576bf688a03b748f24",
+      "size": 638161
     },
     {
       "path": "data/patterns_dll/EDC17C50.dll",
@@ -218,138 +278,178 @@
     },
     {
       "path": "data/patterns_dll/EDC17C54.dll",
-      "sha256": "519af95da0155534a7d8731f4e34c085ee428686c7cbdb83b99d83b7ec88e40d",
-      "size": 1908123
+      "sha256": "2b31e0a87594fdfcb2d8cdbce6621ee370dde025f95ffe11c90895a58ac1a070",
+      "size": 1106249
     },
     {
       "path": "data/patterns_dll/EDC17C57.dll",
-      "sha256": "08a50481e48be7952f97bff97efdcf32e6a4b0f2eb856dc0e279474cc5ebec33",
-      "size": 1563311
+      "sha256": "19b77941b8b100c6c40d5753074a2e7b76fdf791a4b9e9823db5e9a80c66195c",
+      "size": 1116824
+    },
+    {
+      "path": "data/patterns_dll/EDC17C58.dll",
+      "sha256": "198ecfbc892ae93fca70c7db7aa86988a1589f99e1351a9fb7ff7b2ecfd5753d",
+      "size": 924026
+    },
+    {
+      "path": "data/patterns_dll/EDC17C59.dll",
+      "sha256": "44be3aa8edc6b98eb0ba26eda608ef7b2ff6a6645c577f13dcf40c61a2dccd63",
+      "size": 702118
     },
     {
       "path": "data/patterns_dll/EDC17C60.dll",
-      "sha256": "fe1a0d5e84c33e9ff3e4b62faaca75365acc134197ab60f61f3fe4fe04eef575",
-      "size": 1600850
+      "sha256": "cf8d8b9d588ab773566c89e634d230748099c4baeb048c54d9e54821c73f7c06",
+      "size": 1685244
     },
     {
       "path": "data/patterns_dll/EDC17C64.dll",
-      "sha256": "780d3cdd5aa0728ee4a5cbe7e03f012a0d158b270d517ede1ef8a046a5311563",
-      "size": 1851561
+      "sha256": "b0c0eba7aea70447a6ecadd5170c5d7464407976ccb94af2b9b4adf3e710e072",
+      "size": 1470513
     },
     {
       "path": "data/patterns_dll/EDC17C69.dll",
-      "sha256": "5f901501156a32cd6434acd303195af11262dac2f540ab573ef35b87fd067c5a",
-      "size": 7221411
+      "sha256": "eab72937a1320a6aeec2cae992202efd47588bceca2ea2294cc87c3e3540c650",
+      "size": 3004844
     },
     {
       "path": "data/patterns_dll/EDC17C70.dll",
-      "sha256": "60a55f42aa56093bb1cbf26fcb44f3e603ae1242c2fac803eb46bb2cbe1c981f",
-      "size": 2547648
+      "sha256": "b929962d9fd7fde861fe93b6dc0ebec6659d5492805ab98b4b1aa8c4e7f97e10",
+      "size": 1469545
+    },
+    {
+      "path": "data/patterns_dll/EDC17C74.dll",
+      "sha256": "5c321ab3b05a37531f2ac42337d7f7335a718d4e3188cfd15c9a9fd4ec49fcee",
+      "size": 3606509
     },
     {
       "path": "data/patterns_dll/EDC17C79.dll",
-      "sha256": "304e3c837c5448a043165479319062e966f12498888ca43651095342e35294f3",
-      "size": 98351
+      "sha256": "1b683af7f325d8ebf18195770836e046259a1fb9c3b274c79aa92372a8993859",
+      "size": 1689538
     },
     {
       "path": "data/patterns_dll/EDC17C84.dll",
-      "sha256": "097138cc51991c3de9c28d407286685ec32f88b4cddf3377f5a68822244b7dc9",
-      "size": 1382532
+      "sha256": "c9ba7b291af2b57d2d3cdbb1677d2e051536271d5bd5b5955fb692a7a14e7759",
+      "size": 1969271
+    },
+    {
+      "path": "data/patterns_dll/EDC17CP02.dll",
+      "sha256": "9c19b019624164e8cfd1f1d8e36597c3ebaf19dca835e216f32cfd260dc5b2d7",
+      "size": 389534
     },
     {
       "path": "data/patterns_dll/EDC17CP04.dll",
-      "sha256": "8c4e0a973f3782e647dd12688505025d01b40bade5079054b12072240ba564e7",
-      "size": 1664913
+      "sha256": "0e1eef5d695a3b1dd6ad36837adf430b7556f8ff6bd05b39c0777c36d91bad3f",
+      "size": 1287839
     },
     {
       "path": "data/patterns_dll/EDC17CP09.dll",
-      "sha256": "bea121035fe60744f5b792ddd853c59d94058ed22e6b885b68374f641657a648",
-      "size": 1002455
+      "sha256": "4d400a51d73f601fa520aa3ba87e4d254c9f1285b3254f7946a6b7412c8b8659",
+      "size": 640765
     },
     {
       "path": "data/patterns_dll/EDC17CP14.dll",
-      "sha256": "fb55c38059719988ccb781e2e42b833ac50f6bcfdb5697a3729bb61d1c318718",
-      "size": 3402415
+      "sha256": "7a98d4ddffbef7c5293695b604fb893fa032babb49a2e8b0c6ed28a7348e5c87",
+      "size": 3363376
     },
     {
       "path": "data/patterns_dll/EDC17CP19.dll",
-      "sha256": "10c6ac0d5c2cdde3081b9ec33f8874af4debe1624e853258b4bf177595c15395",
-      "size": 915069
+      "sha256": "bf6be0028c029116ddaa2a72afcd2a48f0a7a4f51a61a096f50e495e6c03ebf8",
+      "size": 612403
     },
     {
       "path": "data/patterns_dll/EDC17CP20.dll",
-      "sha256": "7a85c3e7a48f5e86774269082b23ba4388370128d536f1516c63d4cd3b575ea0",
-      "size": 1714622
+      "sha256": "e48c6fe995a8a76912a2c3fcdcf14c48458b74df5963d5b4c18f40cd39824e52",
+      "size": 1397391
+    },
+    {
+      "path": "data/patterns_dll/EDC17CP24.dll",
+      "sha256": "19e3837f124430cc0367137db7e9d30a53b503f7b2ce5452c9d83017031271c2",
+      "size": 719736
     },
     {
       "path": "data/patterns_dll/EDC17CP42.dll",
-      "sha256": "d478f01db02e5c13408bfe1f6a4a270be1ee876101568a5b429de06517d079ba",
-      "size": 188591
+      "sha256": "0b444b2eca6239112721717b8de565693c0b16b5e6a8bd1f4ef1d6d4d4f57284",
+      "size": 1011658
     },
     {
       "path": "data/patterns_dll/EDC17CP44.dll",
-      "sha256": "05a8b4c51cf71cde5b7477fa1324c31e2376daff3e6593bc78ce4055af125f34",
-      "size": 3145807
+      "sha256": "2ca0f6ad99511b944aee1235686d1bf96daf161f8f600c2e7bcf51cfde0ac0e7",
+      "size": 4744541
     },
     {
       "path": "data/patterns_dll/EDC17CP45.dll",
-      "sha256": "ab55beb685e0473a676e22ed311dc0a233b83f8f5370be67e69aec736e553f2d",
-      "size": 237182
+      "sha256": "5f0e64332bf7068f7c32487762a7f4ddbfecb88fff5831194bc1345455a53c71",
+      "size": 1489067
     },
     {
       "path": "data/patterns_dll/EDC17CP46.dll",
-      "sha256": "6532ae7ac8ba08194261898fa3d3d590189c88eaa2bd7213352d60f20c4175d2",
-      "size": 1646806
+      "sha256": "1f03d153c6becd2d0845f62ac299023ab76dcaf7d6b9890d8dc0322989111937",
+      "size": 1473350
     },
     {
       "path": "data/patterns_dll/EDC17CP52.dll",
-      "sha256": "7a8b4811fc7c9b748790875aaf732953f9d9d84f28f6548cc73a0299686cfe0b",
-      "size": 1578759
+      "sha256": "54cb874fc6fa74c13dfa0c7dc8b35ddf5af41bd9e509cacffb88343b5322cd9a",
+      "size": 1469847
     },
     {
       "path": "data/patterns_dll/EDC17CP54.dll",
-      "sha256": "54cc46a9d1cefa2fe6d9e22f9b2637e2ba5c95cfe38acc4edab0647251882a03",
-      "size": 2109857
+      "sha256": "b2673cbc040176835fc918fb81e45f689bbae23b81c6fe21e7c25006f2b4926c",
+      "size": 1772814
     },
     {
       "path": "data/patterns_dll/EDC17CP55.dll",
-      "sha256": "df5c9258a8ac6bacfe0e14812ac1af7feabdcd2d6061f272f5a8113959a1a43b",
-      "size": 301935
+      "sha256": "78cd5181adcfb26b3d0d9b2c74f3d55ad4f671e647e3df155cd5b5f32b979970",
+      "size": 2152422
     },
     {
       "path": "data/patterns_dll/EDC17CP57.dll",
-      "sha256": "7d6f0fee1e07187262084ec85940da96674f1de91b496247086102c8efa59c83",
-      "size": 1517830
+      "sha256": "09fd00641c03b70ee525488786154f57e6c387fbdfa46e7b094f2cf8f9d4fc1a",
+      "size": 1640252
+    },
+    {
+      "path": "data/patterns_dll/EDC17CV41.dll",
+      "sha256": "26cf05da7bc01d5bdf7a5a9b7073559a88778577899eb3f6b7e306c4e7b70e59",
+      "size": 1387177
     },
     {
       "path": "data/patterns_dll/EDC17CV42.dll",
-      "sha256": "149b7d480b7b54df09c2d746631d77ce46e89fad63f6f22d73d892583d072990",
-      "size": 1524085
+      "sha256": "75dfd29fcf826d0c046f341457e0c5064be0a6a90b10d0dd6234bdf0afda5c52",
+      "size": 803812
     },
     {
       "path": "data/patterns_dll/EDC17U01.dll",
-      "sha256": "5d94ec8c27aa7074c7c1972f7607086d79b33405a12e7edbf7340665afa53c57",
-      "size": 365804
+      "sha256": "0ed86023510c7955155c4f0fd06d4e0c4626ef155f142f9ba2c801d4232c42c3",
+      "size": 189944
     },
     {
       "path": "data/patterns_dll/EDC7C1.dll",
-      "sha256": "ae552a95334bedaa972b2febdc5ca659c49343e1d6c8d5fee072a805e59d712f",
-      "size": 105700
+      "sha256": "8b40787055f5a8998ccf750daf1fe1363bf9f10870fbf3fddb43fc81fc869782",
+      "size": 172612
     },
     {
       "path": "data/patterns_dll/EDC7UC31.dll",
-      "sha256": "80fa2ba614d2b2a1c40dc3ea258edf9a51f3a4e6ed7cdd797a4f412167287576",
-      "size": 1219017
+      "sha256": "d56de310a3b0c8fe880017bd72f2fd9f8f86b4b2e09e7440f2dc382d0e492614",
+      "size": 790117
+    },
+    {
+      "path": "data/patterns_dll/EMS2.dll",
+      "sha256": "55fcb431220e97867cf5c5a6ff674a27eb3d64dd9491a6fed18cec4ec268a9bc",
+      "size": 208478
+    },
+    {
+      "path": "data/patterns_dll/EMS21.dll",
+      "sha256": "dbeba2da532c987e0413a511d087f3dd9bee9b0c37e89e4daa9213ea5087ba1c",
+      "size": 128970
     },
     {
       "path": "data/patterns_dll/EMS2102.dll",
-      "sha256": "181f584473c5c6c17362b440dda2c07fc319ee57c6698dd40d6d03bdaa409699",
-      "size": 653065
+      "sha256": "735f1cc07fdb9cddb25dd5d85776ad80c435d10e450a1dad7bc8ddb6fd0ce71f",
+      "size": 686252
     },
     {
       "path": "data/patterns_dll/EMS25XX.dll",
-      "sha256": "b0b9d5cab17907aac89253f49533db97426680ee030cecf990fb0676d2c21ee9",
-      "size": 789663
+      "sha256": "195627eb0efd9e344f85e09a9fd9f14a9cd6bb40ff444967bbb1335762707021",
+      "size": 769275
     },
     {
       "path": "data/patterns_dll/EMS3.dll",
@@ -358,73 +458,118 @@
     },
     {
       "path": "data/patterns_dll/EMS3110.dll",
-      "sha256": "755cc77e3ab229646d3c2599cfc56078b7b5b8579626424dce7c8cc9d097965d",
-      "size": 284007
+      "sha256": "fb7883aa46db245706ec0016d3556220057be70d7f7fcbe3b46c5bf7f1c27f8f",
+      "size": 264159
     },
     {
       "path": "data/patterns_dll/EMS3155.dll",
-      "sha256": "f381c5cbbc71f2757fe2af4ec5fc39307e9bbd1c16e4416a80c912b436e23a59",
-      "size": 848974
+      "sha256": "d2565f4a060fd5091a3e7a62831d29536146fe7c6d42aa380c417524a1d63482",
+      "size": 838030
     },
     {
       "path": "data/patterns_dll/ETC3.dll",
-      "sha256": "c9c29c22860fe45b4469cab1f0e41880d413ca2709f144eae34549301625884a",
-      "size": 3506244
+      "sha256": "4e426d6e42a8fe7958a018aaeabc8a85472cc5a5192ed21fb7a84b198c952231",
+      "size": 2089035
     },
     {
       "path": "data/patterns_dll/IAW5SF.dll",
-      "sha256": "ca48dd1f30adcf742a2b35232635b099f54a8fbbb8a8c1b174aaf2cd17cd7836",
-      "size": 689880
+      "sha256": "6069746ba9613f0b9275d29d05d674512484a5c73544c8872c28088cfc3d99b7",
+      "size": 380720
+    },
+    {
+      "path": "data/patterns_dll/IAW5SF8HW413.dll",
+      "sha256": "18341b57cf4aa007874c8b957d1311b8cb0394358024dc77a8e222880bbac5cc",
+      "size": 540240
     },
     {
       "path": "data/patterns_dll/IAW6.dll",
-      "sha256": "079eea2b75ce9f68ec15d54192de57a2bad8d38d69162ea29d8db20332682728",
-      "size": 480261
+      "sha256": "170cf50e7260ddf749f33bbbd941c4e1ce25b61678ffccf7c1fc50570b153a8c",
+      "size": 512297
     },
     {
       "path": "data/patterns_dll/JB8N42.dll",
-      "sha256": "addf1fc9992c8c9f11b1c72da6ade25fe8dabd9b5e091d2666c104916d168429",
-      "size": 662222
+      "sha256": "010d7d7a7b0474233c9abe2fe43d7a041faf4b1dc275092b7ad15916ba2d0bee",
+      "size": 408368
     },
     {
       "path": "data/patterns_dll/M52.dll",
-      "sha256": "19ac599a3398bb73ce0d2a2ee84e5b17c3dab9efbe7d8222ed24af2da737d38b",
-      "size": 156740
+      "sha256": "c2b4489e667f7949308e6f10055851676888bc917542176425e60bd59e4b2624",
+      "size": 186947
     },
     {
       "path": "data/patterns_dll/MD1CP002.dll",
-      "sha256": "6640f49c1fad350c37f5ee2385fcfc68d0711e95843d014208592da1d253b43e",
-      "size": 2208523
+      "sha256": "dfe6e9a3261083f37feebb7fe7397500b59db6cf735e7ef5a5d14316571cc602",
+      "size": 1934129
+    },
+    {
+      "path": "data/patterns_dll/MD1CP004.dll",
+      "sha256": "9e2cef607606d0d8ddaca8d915be91bf23e7b85fe3f30883e1f43f2a75b3cfa2",
+      "size": 9102474
     },
     {
       "path": "data/patterns_dll/MDG1.dll",
-      "sha256": "1f4937af62e9f2a0005da03ae4ecbf8b828fb566ea5f806875ee0c100e36c9a2",
-      "size": 5172230
+      "sha256": "13e2ea27a2a7c7d50a34cf29794393caa54c875bcfe8ee9130138ed063c8a85e",
+      "size": 16043645
     },
     {
       "path": "data/patterns_dll/ME17911.dll",
-      "sha256": "1932d6bfe1c5c958d0088f14ab8b21add512b38036140b579721525dd35af9d8",
-      "size": 418524
+      "sha256": "991ddab98385d2e39f0e0ff0b2faf8a418edfaad56eb880a95423ba5e93a7d1a",
+      "size": 419948
     },
     {
       "path": "data/patterns_dll/ME21.dll",
-      "sha256": "12cabb0bddbdabd6f759c005245ebf89acce6c59791f69a085f1d09724aea550",
-      "size": 96474
+      "sha256": "acc343f037af0383b155fb727d4744509b8e16b1740b67df96920d8a8eeda656",
+      "size": 117039
+    },
+    {
+      "path": "data/patterns_dll/ME271.dll",
+      "sha256": "cc528b7df80d7150961dc21e02af32fa85bff13b5aab4a3280ad6408490761e2",
+      "size": 306898
     },
     {
       "path": "data/patterns_dll/ME70.dll",
-      "sha256": "f294e2add6c7ea2dbb2781775d34b0dee91ca7fd5d5e51ade29829ebd757b29e",
-      "size": 435337
+      "sha256": "f6ec2deb6845f0f3db560cf105f5b177ae71a481f4cb5c0b39dc644a8bcfd82f",
+      "size": 283500
+    },
+    {
+      "path": "data/patterns_dll/ME71.dll",
+      "sha256": "c4f0d443926101d24cd67e6d8f87e103a6560a195c02d981fe7da9f2eefdd961",
+      "size": 1066723
+    },
+    {
+      "path": "data/patterns_dll/ME711.dll",
+      "sha256": "37406c2a136f6e05cf77c3795fd4b3bd0cba40e22e5f4cdc359fab2bb9e777ab",
+      "size": 2088964
+    },
+    {
+      "path": "data/patterns_dll/ME72.dll",
+      "sha256": "709e7f7d7a070f1251ac6bd03d40291a611bca0a7642f68190e14983a917ed3a",
+      "size": 353736
+    },
+    {
+      "path": "data/patterns_dll/ME732.dll",
+      "sha256": "86ea89ca7f32c17e046b9bdb0b650cba8f564b0b639a6e26e67a7c6a6155f2ff",
+      "size": 389905
+    },
+    {
+      "path": "data/patterns_dll/ME744.dll",
+      "sha256": "dd234be5e704ed9ade0d2497fe940a0edeed33a9b251fd27fd07318142d5e9fb",
+      "size": 505084
     },
     {
       "path": "data/patterns_dll/ME75.dll",
-      "sha256": "a5c059495a6791948ef453809f2503dc82d7ef5840c045061fb7888629c85560",
-      "size": 509593
+      "sha256": "dfbe9c64abe3b366c8e18580a349dd517e247151fb9aea12f849fa5f27ee3e29",
+      "size": 745165
     },
     {
       "path": "data/patterns_dll/ME762.dll",
       "sha256": "84c5de3bbfeb1baa9261353746d9bf762aa70d28096db3f6679a5d131afc36d4",
       "size": 29712
+    },
+    {
+      "path": "data/patterns_dll/ME78.dll",
+      "sha256": "a31421553470d2ca69d35549f3852815cc796a16775ce3eb64050bda7eaa3632",
+      "size": 395577
     },
     {
       "path": "data/patterns_dll/ME9.dll",
@@ -442,29 +587,39 @@
       "size": 874599
     },
     {
+      "path": "data/patterns_dll/MED17.dll",
+      "sha256": "a381677948ee9dc50a08ee402f497e2da90c44963d8a17cfdf1686e5e7d0b06e",
+      "size": 1117449
+    },
+    {
       "path": "data/patterns_dll/MED171.dll",
-      "sha256": "7f78645a5404b55d7a6f36a20a97907a6f49008fc82201b62708f880adc779bd",
-      "size": 3315801
+      "sha256": "3e8060027fdce4de3067325014ec211b63a28f9999977d43be36ce5e3bbf4a40",
+      "size": 3084054
     },
     {
       "path": "data/patterns_dll/MED1711.dll",
-      "sha256": "f6d092195f0896c1f8a43d2dd4b06abefca5bcf772b55c5d569d85f58eddec24",
-      "size": 2974540
+      "sha256": "961d4f8f383e5a763755b11eb019e37580b4dafee629c6bbfbf892aeafeb75e9",
+      "size": 3993614
     },
     {
       "path": "data/patterns_dll/MED1716.dll",
-      "sha256": "73733d4990d20dc07ebe7281f83b3cc7a25c574c17224265019f5c291c30bcea",
-      "size": 2840761
+      "sha256": "8ce1db40daeec6b80b59992f8c30b6113e407918dcea86eb1c9e34eba7f22175",
+      "size": 1213719
+    },
+    {
+      "path": "data/patterns_dll/MED17162.dll",
+      "sha256": "f0e8de7a86b7b6ebf2d02a5334d8f3633e888087825b32ac0d3393911d654306",
+      "size": 1854936
     },
     {
       "path": "data/patterns_dll/MED172.dll",
-      "sha256": "c865380e556d98a82f7cdea9fbc0c80768f3a73b094193b3f7f5f97ff647e00b",
-      "size": 41472
+      "sha256": "4b9a514cfdb9fe0dd3253f40cea9ac6f768954eb4d414e9550d3844b8b7ec5c4",
+      "size": 1131387
     },
     {
       "path": "data/patterns_dll/MED1722.dll",
-      "sha256": "719bb03a976667b00764f8de1522c1fa22cd5060fea8a0f63d1b27f9b6389ebb",
-      "size": 2740263
+      "sha256": "3cff7ee3f62bb4a7fa5acf0ef66004f5bd330e8efb7853c9def449ccef33aa66",
+      "size": 1755072
     },
     {
       "path": "data/patterns_dll/MED173.dll",
@@ -472,199 +627,239 @@
       "size": 702607
     },
     {
+      "path": "data/patterns_dll/MED1730.dll",
+      "sha256": "31949652c9888c694f276b96e4ddca42d06a574b437a7ad7d55e61e1fcd3fb5f",
+      "size": 626720
+    },
+    {
+      "path": "data/patterns_dll/MED1731.dll",
+      "sha256": "f4fdfa2afa33ae392ebb8bb93b2a07b305741f15b25431870f8292e4b8512275",
+      "size": 516676
+    },
+    {
       "path": "data/patterns_dll/MED1733.dll",
-      "sha256": "e81f0c5ab92376c6c892bb942b8fad60c993a69d017aba9f92930853d236eaf4",
-      "size": 874909
+      "sha256": "99b64cdb602fd61d72634fe7b4db39713075095deba3cf1b09ca7867e768a267",
+      "size": 725387
     },
     {
       "path": "data/patterns_dll/MED1734.dll",
-      "sha256": "a3f808f7fccde94c052d85cba0605882f5a2c09274cc7de4a2b53988c209b8a0",
-      "size": 783779
+      "sha256": "ec60e136479a06d0078b29fbb4f56a7521157d5b5f79fe7c00a805e6c476bdfa",
+      "size": 680828
     },
     {
       "path": "data/patterns_dll/MED1735.dll",
-      "sha256": "7c1f5733126abae7fdbb6d8e8c31301eec37c950ede70997f69563f7938bf741",
-      "size": 140375
+      "sha256": "f7895708daf48d43414fdd0dc042d6b2810fbbd714ab078254eee73ae7893f4c",
+      "size": 1006903
     },
     {
       "path": "data/patterns_dll/MED1752.dll",
-      "sha256": "5fc82ff35a5c90bef221b492470d51c812650e9d4b2ec34a4e23c1e6e1652eca",
-      "size": 902674
+      "sha256": "21529321c9681de9ee86347c631e72e17c0545cd35e307a1ed43b99587bb6843",
+      "size": 848661
     },
     {
       "path": "data/patterns_dll/MED17520.dll",
-      "sha256": "863a174f59bb96bf94b6fff283e223d8f6f44c14a0ae7d00749d744687e460df",
-      "size": 725162
+      "sha256": "947851a83674dbedde93168804c5ff8db6882e6a8e405ffc182d7a422bcbdeb5",
+      "size": 652003
     },
     {
       "path": "data/patterns_dll/MED17521.dll",
-      "sha256": "af9f11990df8310f14f0a0ff5020108bd7d9745ecf978f2f84902cf12b45d3c5",
-      "size": 1007946
+      "sha256": "cf1e79d0171a8e956bddcbba14e36664a2baaa4077bff8f8419bd081af57c65a",
+      "size": 907348
     },
     {
       "path": "data/patterns_dll/MED17525.dll",
-      "sha256": "854b4395f65036d5de6abf0a34acc1d3e114be8aea757b4b008a31721022c437",
-      "size": 88346
+      "sha256": "22bbf81ae292496972061cef5416ab47699616f3f704bf8956a0a0acfad0ed13",
+      "size": 856860
     },
     {
       "path": "data/patterns_dll/MED177.dll",
-      "sha256": "dbc8b61534b22e728a5c5905efa9e3f4a3d5faa039eea580bd71c4afc6f9738b",
-      "size": 1749215
+      "sha256": "db666a7d8546d9cb2a805abc2ef9f775d8e68eb4e6f2735eaf0dcac44b359647",
+      "size": 3326940
     },
     {
       "path": "data/patterns_dll/MED1772.dll",
-      "sha256": "dffc6b382bc6f8450724193cc1ddc8eb5e975ce90ccf6c2bd774beced3b121a6",
-      "size": 138705
+      "sha256": "aee55a429a3a2893c56d41d2e70abd8bc4809abf55211c17cfe64ae511e2f98c",
+      "size": 1933342
     },
     {
       "path": "data/patterns_dll/MED1775.dll",
-      "sha256": "cfef8cef9ac4902a3b44948a27cd6abf9d8cbf090c5ced91c946db16d0b35b13",
-      "size": 1633617
+      "sha256": "820347ddab422cf3afdb56f64cc0afe8962a7c539a98a6ca7ba032ad55ec3ee6",
+      "size": 1513832
     },
     {
       "path": "data/patterns_dll/MED17831.dll",
-      "sha256": "3010f8315d12937ea1d5442b28e2352146b8222605276dabbd25b75ecd912acb",
-      "size": 976951
+      "sha256": "51655d405e03f687bcd715f2c6c515431e7e7d2960e5c81a9e9c0a9be02167b2",
+      "size": 840918
     },
     {
       "path": "data/patterns_dll/MED17920.dll",
-      "sha256": "c2ec74fab7024bc84f41d0ccb9c26bbe51b58c0313275e5cc19486e4d2e715c2",
-      "size": 401294
+      "sha256": "d5523444e9db5f31bba8a84a9c21b207c59306d36c2c65bc9c30ec8a77379378",
+      "size": 466318
     },
     {
       "path": "data/patterns_dll/MED1793.dll",
-      "sha256": "788a42c9a2275a1a6cff5f8c4a0aca5fe411e44136ebecef5f18c321364f57ab",
-      "size": 184943
+      "sha256": "11bd3dec9c7ac97ea6ebe33620f948fb9e08f4ed5072ce39019778fbd74922ad",
+      "size": 1120015
     },
     {
       "path": "data/patterns_dll/MED1798.dll",
-      "sha256": "df5e0cfc995dd4654bb4d8a19ad26eb3ee9b352e2ba0c560387b441f6dd9f7b7",
-      "size": 720077
+      "sha256": "a55234f6c08f9d73a8ad27816110ad1aec5b520aaa2fc27f43181f98679b799d",
+      "size": 1092298
     },
     {
       "path": "data/patterns_dll/MED91.dll",
-      "sha256": "b4a030c43f94956687465d57c688b0e430d40a62341ef20be4238a49fbe45bc0",
-      "size": 2910739
+      "sha256": "f7112429525b8e714c58392b6d1884466d22078b08a665ed24a8aebe45bb011a",
+      "size": 2732574
+    },
+    {
+      "path": "data/patterns_dll/MED912.dll",
+      "sha256": "1ec67a91b1da438875b9cf38b52738456b2182a77b63b8c61d16b85a9fba6611",
+      "size": 783933
+    },
+    {
+      "path": "data/patterns_dll/MED95.dll",
+      "sha256": "f3b5f0f5549843527d13b5d3936ed3131df0b3f3334c880d96127abe62378b18",
+      "size": 579797
+    },
+    {
+      "path": "data/patterns_dll/MED9510.dll",
+      "sha256": "e8ac8ee14746e795bbcaaaf967aa8d9b737b3ca11972af65fd21233c0d761eb0",
+      "size": 725590
     },
     {
       "path": "data/patterns_dll/MED97.dll",
-      "sha256": "1f818172528266e1afd64280c22c91c9e07354dbc1a52ae84b800b1f8b28347f",
-      "size": 1196932
+      "sha256": "3789ab6f6b80d1b4800ef2e9e09aec30aca10d07525f5d5a90d5096164d05408",
+      "size": 1017016
     },
     {
       "path": "data/patterns_dll/MEDC179.dll",
-      "sha256": "47435b5ea7c28e2fc5d7e9dc8547f5313896b753159eb24541392a9fbad14a55",
-      "size": 2546762
+      "sha256": "93b43c28e953e278b6af847259d8f495cf5660e69577946200e9c962767cf88d",
+      "size": 2061927
+    },
+    {
+      "path": "data/patterns_dll/MEG1011.dll",
+      "sha256": "0323e8705886afaebb1fabede651785b7f2115e60267c830faa0f1e6cc17aeb4",
+      "size": 293263
     },
     {
       "path": "data/patterns_dll/MEVD1723.dll",
-      "sha256": "2e00e6dccc41ac428f685b39ccf8a189553626698f055f57cfc09ddc41bd4c4d",
-      "size": 3925033
+      "sha256": "cabedacdacae7951e996daad807d3914e0efb4d82d499fd0091ce157297c1bf2",
+      "size": 3075845
     },
     {
       "path": "data/patterns_dll/MEVD1724.dll",
-      "sha256": "e01ef6c0acb148fea622606c666bcc81ec938241eabea41c519f6cdb959e31ee",
-      "size": 1447892
+      "sha256": "ac9705379dc6a7dea1e1202eeeddf18afa0c0bcca91a1aa2d8fddd27065c9b7e",
+      "size": 726168
+    },
+    {
+      "path": "data/patterns_dll/MEVD1725.dll",
+      "sha256": "1cba3acd77de78df4c173561338ce1fcde30606126681cdcc4b9edd58b0248b2",
+      "size": 859362
     },
     {
       "path": "data/patterns_dll/MEVD1726.dll",
-      "sha256": "20da4c135c97c9139770fd0cf1cd1de335d2662f1092b19ecf62f6e62feae07a",
-      "size": 2810797
+      "sha256": "33e9b180444083643153ad4a16a7faab612cc96167287422ba7e1df95c18de06",
+      "size": 2404246
     },
     {
       "path": "data/patterns_dll/MEVD1728.dll",
-      "sha256": "0a01ccd554eb332e1511f87528bdbc49ec543ac4ef8d318b84daea1a38200e33",
-      "size": 3783777
+      "sha256": "6e6a71c6cba3f06d46a044cebd2d15e9ab16df6cedfd46288caeaad52198f35b",
+      "size": 1565866
     },
     {
       "path": "data/patterns_dll/MEVD1729.dll",
-      "sha256": "a241718e90edcca1ba36a0754a547b322707caca59e52856c5cdca6f367cf74d",
-      "size": 1593383
+      "sha256": "ce52968f59722367cced713a5a860933533894f1aaf89c6cf0f1f191ca390086",
+      "size": 2102961
     },
     {
       "path": "data/patterns_dll/MEVD172G.dll",
-      "sha256": "f0571495c05d296e8b26532424048dd26b2bd6d9b6a64d29a68fefd97cd3a314",
-      "size": 4310120
+      "sha256": "ac8469d29925798235fcd65af5a7bf7c46c6e409d4a6b62b99120ac0a367d927",
+      "size": 3374600
     },
     {
       "path": "data/patterns_dll/MEVD172X.dll",
-      "sha256": "fd07ddb22872882aceca097f2d3116774977d9e4c16a8b2f0f0d9ea4beb1b1b1",
-      "size": 1981680
+      "sha256": "94d98f53cd01d33232a1439698c77b4d66ace4cd215991302ebe4e6fd8e2020c",
+      "size": 1931320
     },
     {
       "path": "data/patterns_dll/MG1CS003.dll",
-      "sha256": "d03134edf8ab9ee68ef369b63aea620f7b9e3d10a7aea93b6e78ae3342d546c9",
-      "size": 6599663
+      "sha256": "4242e5bee355d106a863cb96aec04018ab4c889d4544a35abaca95f18b091fd6",
+      "size": 4918904
     },
     {
       "path": "data/patterns_dll/MG1CS015.dll",
-      "sha256": "9c8836dc46d751549054f1ca260369ad0579a6b7883425284424f109704a43dd",
-      "size": 44621
+      "sha256": "82066218eed0e4873d0a42f0bf6d13b6b9aa3a72f96b2a9b30a3ab2123fd9a21",
+      "size": 599397
     },
     {
       "path": "data/patterns_dll/MG1CS201.dll",
-      "sha256": "c6ec37637351480183b3c64993232044c19ea880fcfe69fdf5fbf07dac596436",
-      "size": 1793086
+      "sha256": "0ed6171e9cbd094e9fb17c012c2e311d4417afdda24f2bceabe0347232696a70",
+      "size": 1734055
     },
     {
       "path": "data/patterns_dll/MJD6.dll",
-      "sha256": "c6be790f09e1fa5ede9d4d8912abab05a25e188901d13eb04e96bb7427087e75",
-      "size": 37501
+      "sha256": "24d6d08647525c3775b5054cbf6dae81080a2fa10c94210aaaba620e8b30d39b",
+      "size": 321653
     },
     {
       "path": "data/patterns_dll/MJD6F3.dll",
-      "sha256": "f7ce5c222ba811cde54aeb30304ebcae13c0fbb57b043ab6bafe7de1eb432a2f",
-      "size": 427094
+      "sha256": "6f69c114f4a24d556f1443b879833e3ce407bf430bc082673d0105fab6ebb5e3",
+      "size": 380863
     },
     {
       "path": "data/patterns_dll/MJET.dll",
-      "sha256": "bde92e0a8168f80f17f960891a5b268d4fed1c8a4d6bc8c34a20aa4a77ced536",
-      "size": 3000694
+      "sha256": "65bc4dc959ffbb4da7701d56e8f6065187cf5a6b721435bcbd67206d8569d41c",
+      "size": 3278734
     },
     {
       "path": "data/patterns_dll/MM10JA.dll",
-      "sha256": "5014d8f36ee6986dffb500a9d1ea9dffd6f027cab8f89be2b7a778a357f5c3e9",
-      "size": 1432856
+      "sha256": "604d9467a45812ecc5355b2d72857560ecc50c528ac9eb506fa5cae168fe921f",
+      "size": 1331789
     },
     {
       "path": "data/patterns_dll/MM7GV.dll",
-      "sha256": "bb591bbc42f66baa3bf1d2dc806b7ecd9e5dc9d96d49b358a1c86f7f664b453e",
-      "size": 173263
+      "sha256": "26e856a5f9ca30a96648b428b95272f03d25dc5b9f29e9eb60f999b39d423b77",
+      "size": 368721
     },
     {
       "path": "data/patterns_dll/MM8GMK.dll",
-      "sha256": "41fbcd01ac4146d219b8f8499ad7dfa196168d595de3d6f2f6c8237353cd90eb",
-      "size": 753119
+      "sha256": "43e1dc69e5cb71e5a31ab2c04be561721c73d693478f296cae40fa6483affa19",
+      "size": 766509
     },
     {
       "path": "data/patterns_dll/MS42.dll",
-      "sha256": "898d641f85f4df02b45f6f77c0ae2286e8190b606e842585dd3f7a6029b67efe",
-      "size": 946867
+      "sha256": "98204033acacb4a899c35e03e6ec2f5d65c7086b15e58caebfbe7cfe2cc56ca4",
+      "size": 745832
     },
     {
       "path": "data/patterns_dll/MS43.dll",
-      "sha256": "f2cf4e4d16531db6ee495c95b49a8ce1b4070936381abc8f2b011c439758af95",
-      "size": 3078400
+      "sha256": "aebed45c3146c1bb4a385e3fb53eb7d045af0d2eb067d65615f8d19e5d449e38",
+      "size": 1707317
     },
     {
       "path": "data/patterns_dll/MS45.dll",
-      "sha256": "91685d184e81124e867ef2b21ad03799d2d6a68fdc71dc855c7daee6cb949dd4",
-      "size": 2149686
+      "sha256": "a49e7fb9f2ac0254ed3757c6b9a0c5f4d14f15766c4e901cbef7a08cc753649d",
+      "size": 1692570
+    },
+    {
+      "path": "data/patterns_dll/MSD80.dll",
+      "sha256": "1915f5c00af43e578c0aab5b9b4126bf6c0122a614dc5ee01f66fd4bb157a166",
+      "size": 770709
     },
     {
       "path": "data/patterns_dll/MSD85.dll",
-      "sha256": "61801261745498eecea79ff57d72dbc27194029cf3a87f3bd999c516ada752e7",
-      "size": 1286128
+      "sha256": "d82c095247065e9ef9d2be9367c2fa300a1506c95bbfc75bce763706d3828399",
+      "size": 870820
     },
     {
       "path": "data/patterns_dll/MSD87.dll",
-      "sha256": "111f2a68c2b138c2b1900daacca4661b492e4991e9f9e68349dd5ca4867b46dc",
-      "size": 3265261
+      "sha256": "85ee73b70682fe13f62ac9a8b8fe31324aa4e85705fdfa220a0db75229aa8f81",
+      "size": 850497
     },
     {
       "path": "data/patterns_dll/MSD8X.dll",
-      "sha256": "60de50c768e6c2f2a7b74d572fe0d77c15bf9e900b49be0b74bc111ea4a92a1e",
-      "size": 2421051
+      "sha256": "6100ccd450feeecdc196eb94653ac93abb95f383c23e967419d9e77ad5890220",
+      "size": 2191466
     },
     {
       "path": "data/patterns_dll/MSS51.dll",
@@ -688,8 +883,8 @@
     },
     {
       "path": "data/patterns_dll/RE360050G54.dll",
-      "sha256": "521541189a0060052dc97ac4a4e9eef519dfd13c89e96779834bb7b956a2b19f",
-      "size": 13984
+      "sha256": "a73898240c5de85ad2edf6a9b5fc402926a47b165b6001a8fb458a4b4f10f5a5",
+      "size": 13955
     },
     {
       "path": "data/patterns_dll/SID201.dll",
@@ -698,38 +893,48 @@
     },
     {
       "path": "data/patterns_dll/SID208.dll",
-      "sha256": "bee354ec061a697e66c7f5a41cc380949b1fc4d73a3e319ad66b3f8d460ec68c",
-      "size": 1523643
+      "sha256": "48453ea1fcccedf8bb5bd34c91145e7456f88f073f902a7dc0b158a6cf3853ac",
+      "size": 1342798
     },
     {
       "path": "data/patterns_dll/SID209.dll",
-      "sha256": "7ebb25e86f72b6a65ad1adc480cecfd0234325aec0d73b1e56b56bb507d7c689",
-      "size": 2456942
+      "sha256": "c3bcbb8e92628b653812c1400ac77c5bf0ab2012d216ba84f8e9e247790eb13f",
+      "size": 1686681
     },
     {
       "path": "data/patterns_dll/SID211.dll",
-      "sha256": "cc4ac406a7c1d6b88aa04b1cc930e75081d24027684bf4798abcaefb8d7c4136",
-      "size": 2872611
+      "sha256": "f2b27e772d2a0920343093d75424d881687b7f40d7d4a7641930db922837976a",
+      "size": 2329200
+    },
+    {
+      "path": "data/patterns_dll/SID301.dll",
+      "sha256": "e23162ad02050baa318c160d7cc4248bf6e6c90bdb549f4a1e58b27a5643be1b",
+      "size": 36448
+    },
+    {
+      "path": "data/patterns_dll/SID305.dll",
+      "sha256": "ef290b6262d9be06560f39b1b472ef3315c9b925e4974e7f63c1c173bd765cb1",
+      "size": 959355
     },
     {
       "path": "data/patterns_dll/SID306.dll",
-      "sha256": "8dbbea19970e71c783715022a471f1ffa67eda92459ebe182445d4fefc78c3bd",
-      "size": 491908
+      "sha256": "3bdcb7850e40dd28de2e6061934d914fa7bcc03a07a76b680d5f93a85712dd77",
+      "size": 387276
     },
     {
       "path": "data/patterns_dll/SID307.dll",
-      "sha256": "273f2e93bb5bb7fa12ad1614e33823017ea2cdadb39bdca8dd7a8d47fb8086c3",
-      "size": 981383
+      "sha256": "fe2a38c4b55d7b9640ce2acb38e26ac0fb485dee87e75d1cdf7737baeab6dcbb",
+      "size": 1258166
     },
     {
       "path": "data/patterns_dll/SID309.dll",
-      "sha256": "4b01ea0a3fe74952f1987cd57f79ecc3879237cd933eb888407f6246b240c8ff",
-      "size": 833768
+      "sha256": "7461e1aceab063c89f2d9e520551d172fa475382e8201fc8a6418953df8bdb69",
+      "size": 638534
     },
     {
       "path": "data/patterns_dll/SID310.dll",
-      "sha256": "55f3141619255914147d4cdd3f9ae244dbb0c1910a0d1aff4027a852ae5015a9",
-      "size": 1276800
+      "sha256": "1c8958986f2c4a2dd23ed959c4be2803e8e88589871395f3551bfa863b139c61",
+      "size": 1706920
     },
     {
       "path": "data/patterns_dll/SID803A.dll",
@@ -737,24 +942,34 @@
       "size": 389618
     },
     {
+      "path": "data/patterns_dll/SID807.dll",
+      "sha256": "1f1b4d49d3e67f07f03df6d204c2ec0de0db2b807551c248d1364d95a6f87f8f",
+      "size": 1303520
+    },
+    {
+      "path": "data/patterns_dll/SIM266.dll",
+      "sha256": "4d9b25473d0554411bfe45e675b64424d73ee15328b9dc0231b21c7fe325fa34",
+      "size": 526158
+    },
+    {
       "path": "data/patterns_dll/SIM271KE.dll",
-      "sha256": "1327fb674ae5d976b464cd470f7596e4bab5bc825d48f7dfa50082087f4b60e2",
-      "size": 588472
+      "sha256": "7bf0373723629a3554478ba3a3e5fd0c11356edc18bcf261d630960754141d16",
+      "size": 692338
     },
     {
       "path": "data/patterns_dll/SIM2K.dll",
-      "sha256": "f056996c58e75fa04b9be1fb66214f628fbc04825fa6206d2c775597d98fc929",
-      "size": 805040
+      "sha256": "a6e2e5974b6a269ba6826eaba1ab2b0cbeb3a7602b7c0649d6fef3db8f8a78fd",
+      "size": 849126
     },
     {
       "path": "data/patterns_dll/SIM4LKE.dll",
-      "sha256": "31e14bc6fde8572d486933ea4f758b90b1ad1139b963fa24b9ea7d2cdb226950",
-      "size": 373437
+      "sha256": "e1a2a2b33b40d321ee6ec1cef5002d518123741ae3542d031041eae76f781911",
+      "size": 478629
     },
     {
       "path": "data/patterns_dll/SIMOS.dll",
-      "sha256": "4d22cd800c7ef21132f4a4ce9f8fef4e5676ffc6efdf8abeab872d24f71f1625",
-      "size": 3118149
+      "sha256": "51bd50ba1958c3f8561216ee7813d443591c0284258b5f927eb80e155577697b",
+      "size": 4248878
     },
     {
       "path": "data/patterns_dll/SIMOS10.dll",
@@ -763,68 +978,113 @@
     },
     {
       "path": "data/patterns_dll/SIMOS1010.dll",
-      "sha256": "6111fd37421c71f4ed4e6e35eb7eac8efe200840e4ebf85bd19dc764c4024dd7",
-      "size": 583471
+      "sha256": "64ba7208683adc51acd3450778d9f7f63f5e4dcfc26ea36388650494dac870f2",
+      "size": 684312
+    },
+    {
+      "path": "data/patterns_dll/SIMOS1022.dll",
+      "sha256": "cf9746980c774286b282351cf82d4684b8b7c43fb4c3acffec8a7cceb0003530",
+      "size": 22245
+    },
+    {
+      "path": "data/patterns_dll/SIMOS11.dll",
+      "sha256": "83a8f83cf923bb80ca00c40495d9dd5ec5e831a40905f4f041bd16a004f68045",
+      "size": 514050
     },
     {
       "path": "data/patterns_dll/SIMOS12.dll",
-      "sha256": "5d51df78404e1d56ac0953bf9cabee05f5874b2a86f344c7c4d43e54c21f8f79",
-      "size": 2581755
+      "sha256": "f043048266ab25910a25e64b94680511a1e26d49d28a0414a1c4e23ef431df0c",
+      "size": 1811107
+    },
+    {
+      "path": "data/patterns_dll/SIMOS121.dll",
+      "sha256": "876fa23694c321b18a7b69202c8ba6d1d2a351dc57d13e33e0f52bfbdf4698bc",
+      "size": 1845468
     },
     {
       "path": "data/patterns_dll/SIMOS122.dll",
-      "sha256": "4221df1286668133770ba501b1190bd0e10212510bebdb4278d2d32af9e31491",
-      "size": 1258419
+      "sha256": "8a62b28d1ef93b88235c3291a7bb29246dcdefeddaa1ed2feff0560867dff492",
+      "size": 1962759
     },
     {
       "path": "data/patterns_dll/SIMOS16.dll",
-      "sha256": "44fd47dc2b397b91b900adf9dd5ed0e4cdd0a287bfecd42decd5d7d90ac88fd3",
-      "size": 981883
+      "sha256": "838a8b575832249ae64ff0c079130d35942ec79d325d0860dc96c951346a194d",
+      "size": 2207241
     },
     {
       "path": "data/patterns_dll/SIMOS18.dll",
-      "sha256": "567874d055ee2bd005ab80ba52a7f980005ececaeb1fe4694bae2093cbbb9ce3",
-      "size": 14370979
+      "sha256": "9f40f1ed77de059e8474f75fcfcf4a36fdd51514d152d0dd7f30bcbdeb483c87",
+      "size": 5826848
     },
     {
       "path": "data/patterns_dll/SIMOS181.dll",
-      "sha256": "ad6d9f17291c000e7bb189b9aecc118ffbb61f3dc6fdb5cf8a1b8af208c4b12c",
-      "size": 8145370
+      "sha256": "08985438b3b0fa55f421b6127403d78e7a3de745d52526729e4d1e9d52468c0e",
+      "size": 6672739
     },
     {
       "path": "data/patterns_dll/SIMOS1810.dll",
-      "sha256": "156c141771c6e5b656865f3f550d87f38145b5b1eebac20b3c8b8bee23086dc5",
-      "size": 5367502
+      "sha256": "618f31f6326dee5bb9f5579b4d9ceb8fdb2a4dca8360589f973f08c70ea2a3bf",
+      "size": 4177113
+    },
+    {
+      "path": "data/patterns_dll/SIMOS1812.dll",
+      "sha256": "3a2622fbd570dd4835b0704ed40eaa5da2056a195b503c00c53acd1bb89cd45e",
+      "size": 1982536
     },
     {
       "path": "data/patterns_dll/SIMOS1841.dll",
-      "sha256": "59808a3825ab56d7fb0c60a887a391e45ae17a596a7d0e8064a2c89e34245264",
-      "size": 7237922
+      "sha256": "5b3a71ef6ab9da5783bc4ef8c037c4c876b4ceaa3d91ce7088e49ff45098eceb",
+      "size": 3959835
+    },
+    {
+      "path": "data/patterns_dll/SIMOS1841C8.dll",
+      "sha256": "66f44dff5fe79e36f634fb56a66306323b3ea88f775cf43a940313d071501731",
+      "size": 2448684
+    },
+    {
+      "path": "data/patterns_dll/SIMOS186.dll",
+      "sha256": "d052e08c8664006332511fb5354501d5633f5246b3d53215f6b952d1936a5ffe",
+      "size": 1974161
+    },
+    {
+      "path": "data/patterns_dll/SIMOS19.dll",
+      "sha256": "b05e635e3a90456fa66c93280ae698c5a10bdeb8988ac0235e4c197b31412221",
+      "size": 1454285
     },
     {
       "path": "data/patterns_dll/SIMOS192.dll",
-      "sha256": "6de205c067f316fbe824b44b4872a3d28c87f9831271ec52b0ef57df0560f33a",
-      "size": 5169685
+      "sha256": "e33d6bcf0973c0c7715a85e72b73c39781907804590aa536338f8709e21b2168",
+      "size": 5795245
     },
     {
       "path": "data/patterns_dll/SIMOS193.dll",
-      "sha256": "e83311dc9970a5bcf643097e47319b2531d6afe018535fa9fc1069c0e1602746",
-      "size": 3228390
+      "sha256": "8bafb72d1dbadb77ad343bd34ff8ca85abd45dfc460df99b57b2e1b33b549b26",
+      "size": 2305236
+    },
+    {
+      "path": "data/patterns_dll/SIMOS19362.dll",
+      "sha256": "64ad76636ec4cd219bd70cf3c48515d735dab5d34f00cf611ec9c838b6a4337b",
+      "size": 1977596
     },
     {
       "path": "data/patterns_dll/SIMOS22.dll",
-      "sha256": "fed9279b7c47fee9cb886107aceb219a36e7b61674a6fee513f0de9a07340ad0",
-      "size": 3229382
+      "sha256": "de1e748c1ea754a007cf1fcd2dc6dee3b110d07f2f95f01b0e0b57bacfa51c8d",
+      "size": 2810398
     },
     {
       "path": "data/patterns_dll/SIMOS8.dll",
-      "sha256": "0075917dc21dc55e5642039e116512dbd1db46197da2298b40df14ef6df2df1d",
-      "size": 1385414
+      "sha256": "66cadcf02969d89c0fcbce1ccee7f57f4056f24f6b888838d33c81462e056e40",
+      "size": 1266826
+    },
+    {
+      "path": "data/patterns_dll/SIMOS84.dll",
+      "sha256": "cdca977e87ccc95aa6219ed0c43eedfa3f5df1e1247bae91ff5768d78d51e166",
+      "size": 1023638
     },
     {
       "path": "data/patterns_dll/SIMOS851.dll",
-      "sha256": "c383e0aa2465400063ab1007af5c4ab81a6ed1436c3da949ff4480fb1224cfd6",
-      "size": 1793854
+      "sha256": "f77bbe36a49fb8bd5f8608721cf07014a9825bbbbf05287d21af44c41b027a0e",
+      "size": 1656377
     },
     {
       "path": "data/patterns_dll/TRIONIC.dll",
@@ -832,9 +1092,14 @@
       "size": 280739
     },
     {
+      "path": "data/patterns_dll/TRIONIC8.dll",
+      "sha256": "7a5a4003716ef08ae9d81a736fd1cf7b019e131fdbd09edd82b2c7aa48b0e226",
+      "size": 321067
+    },
+    {
       "path": "data/patterns_dll/VL300.dll",
-      "sha256": "649c96f0991052f5fbefe344eccc61eb7807e91549aebeccbe81f9fd66c798dc",
-      "size": 177039
+      "sha256": "23bc7d01afab0fbe347bff19e9b3fd8ca9bf9df64f4510709564edb3a034f8be",
+      "size": 177414
     },
     {
       "path": "user_messages/english.dtc",
@@ -843,13 +1108,13 @@
     },
     {
       "path": "user_messages/english.lang",
-      "sha256": "24aed535212c2e80d72318dd6c1cc204159b698382417f03331065fdd11f7972",
-      "size": 66524
+      "sha256": "845e945447ab95de5e25605768404ba4b41afaa72ab10f68546815fa199da69d",
+      "size": 67911
     },
     {
       "path": "user_messages/english.map_name",
-      "sha256": "14ce93837c5fd788317e23a27054fc59046f21966edf4423d698a0c606cf3661",
-      "size": 4736992
+      "sha256": "758b727ed2b0a71316b32dc46a13b417406b64d9ff0c519a4179814ac1366923",
+      "size": 5124071
     },
     {
       "path": "user_messages/polski.dtc",
@@ -858,15 +1123,15 @@
     },
     {
       "path": "user_messages/polski.lang",
-      "sha256": "ec42e1ae7611fd192b56b5be19b19766b16ba56bffdd7ad2f9197a97edccec6d",
-      "size": 70399
+      "sha256": "4b7199d6220dbbddf290934734b5d3f1291a9e3ca6ea0dd70c256232c74ac7bc",
+      "size": 71917
     },
     {
       "path": "user_messages/polski.map_name",
-      "sha256": "7a0d6a1b745ff430dbb1f6f3ef5d0d5d58c3b0d3fa09f1e9fa95dbf92bbeb77b",
-      "size": 5218746
+      "sha256": "05df8cb69be95e4c7d47a3e866e191da95bc56866672b562dc37c41243e91337",
+      "size": 5634839
     }
   ],
-  "files_digest": "28bb8e6e24af6cc16b9df1c5df3db0e3023c5654dc2c3cd1bcbba0a68dff9eaa",
-  "sig": "xI+sKuDMkB6hPoIZqQA8cdt1Ben4TOuaCMStrtveOxm0ZGrDBtzfcSiJ0qQCCX16nuDjiVNflOW4ZtlDXFZVMw=="
+  "files_digest": "19b633fc63288f9f1c40ed4a00e848eb67317cf9a6b399002d3e715174359e42",
+  "sig": "JfhuvZLLoYPPJ8a5ZKYIIK1+BHeBnEggOQeUTLNdnZSgK3IZxdMlQy+UZz2HVJZ56DU65BGUYk0fZxHIQsOYfQ=="
 }
