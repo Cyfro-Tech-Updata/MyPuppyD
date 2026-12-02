@@ -1,5 +1,5 @@
 {
-  "version": "0.0.7p",
+  "version": "0.0.7",
   "files": [
     {
       "path": "data/patterns_dll/6HP26A.dll",
@@ -1133,5 +1133,5 @@
     }
   ],
   "files_digest": "85a95cc40e3f9c10bfa2e21acb8fe51103f98d06b9800e5a58e314f531b7dc09",
-  "sig": "FrskFJzfb4l2zfx78PDMwRiSv6ZPvD5yIlXDdDt9dl02SG/lyui36iN9iEwX0gthC0Eprk6slHs5raXYmSxYsQ=="
+  "sig": "/jY+GTL1cUcRG56oz/dNfwXqXB5+g6LVy7JSHYMKwvSNALXiQ6y9m77VfdYXqWreEqUNthJ9ZsxLToEbVz9yJg=="
 }
