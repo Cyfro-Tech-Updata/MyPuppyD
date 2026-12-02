@@ -241,9 +241,34 @@ PICK_DLL_MODEL_TITLE=Wybierz sterownik (suma kontrolna):
 # Sekcja: Menu popup (zębatka ⚙)
 # ════════════════════════════════════════════════════════════════
 MENU_INFO=Informacje
+MENU_UPDATES=Aktualizacje
 MENU_LICENSE=Licencja
 MENU_SOLUTIONS=Rozwiązania...
 MENU_SOLUTIONS_DET=Rozwiązania detekcji...
+# ════════════════════════════════════════════════════════════════
+# Sekcja: Okno Aktualizacje
+# ════════════════════════════════════════════════════════════════
+UPD_WND_TITLE=Aktualizacje — pliki pomocnicze
+UPD_COL_FILE=Plik
+UPD_COL_LOCAL=Stan lokalny
+UPD_COL_MANIFEST=Stan w manifeście
+UPD_COL_STATUS=Status
+UPD_ST_CURRENT=aktualny
+UPD_ST_OUTDATED=do aktualizacji
+UPD_ST_MISSING=brak lokalnie
+UPD_ST_PENDING=oczekuje
+UPD_ST_WORKING=pobieranie…
+UPD_ST_DONE=zaktualizowano
+UPD_ST_FAILED=błąd
+UPD_BTN_UPDATE=Aktualizuj
+UPD_BTN_CLOSE=Zamknij
+UPD_BTN_REFRESH=Odśwież
+UPD_MSG_CHECKING=Sprawdzanie aktualizacji…
+UPD_MSG_NONET=Brak połączenia z serwerem aktualizacji.
+UPD_MSG_BADMAN=Nie udało się zweryfikować listy plików.
+UPD_MSG_ALLCURRENT=Wszystkie pliki są aktualne.
+UPD_MSG_UPDATING=Aktualizowanie {n}/{max}
+UPD_MSG_SUMMARY=Zaktualizowano: {ok}, błędy: {err}
 SOLDET_TITLE=Rozwiązania detekcji – co detekcja map umie dla sterownika
 SOLDET_COL_FAMILY=Rodzina wzorców
 SOLDET_COL_PATTERNS=Wzorce

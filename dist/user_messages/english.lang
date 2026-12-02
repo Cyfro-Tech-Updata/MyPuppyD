@@ -241,9 +241,34 @@ PICK_DLL_MODEL_TITLE=Select ECU (checksum):
 # Section: Popup menu (gear ⚙)
 # ════════════════════════════════════════════════════════════════
 MENU_INFO=Information
+MENU_UPDATES=Updates
 MENU_LICENSE=License
 MENU_SOLUTIONS=Solutions...
 MENU_SOLUTIONS_DET=Detection solutions...
+# ════════════════════════════════════════════════════════════════
+# Section: Updates window
+# ════════════════════════════════════════════════════════════════
+UPD_WND_TITLE=Updates — auxiliary files
+UPD_COL_FILE=File
+UPD_COL_LOCAL=Local state
+UPD_COL_MANIFEST=Manifest state
+UPD_COL_STATUS=Status
+UPD_ST_CURRENT=up to date
+UPD_ST_OUTDATED=update available
+UPD_ST_MISSING=missing locally
+UPD_ST_PENDING=pending
+UPD_ST_WORKING=downloading…
+UPD_ST_DONE=updated
+UPD_ST_FAILED=error
+UPD_BTN_UPDATE=Update
+UPD_BTN_CLOSE=Close
+UPD_BTN_REFRESH=Refresh
+UPD_MSG_CHECKING=Checking for updates…
+UPD_MSG_NONET=No connection to the update server.
+UPD_MSG_BADMAN=Could not verify the file list.
+UPD_MSG_ALLCURRENT=All files are up to date.
+UPD_MSG_UPDATING=Updating {n}/{max}
+UPD_MSG_SUMMARY=Updated: {ok}, errors: {err}
 SOLDET_TITLE=Detection solutions – what map detection supports per ECU
 SOLDET_COL_FAMILY=Pattern family
 SOLDET_COL_PATTERNS=Patterns
