@@ -1,5 +1,5 @@
 {
-  "version": "0.0.8",
+  "version": "0.0.81",
   "files": [
     {
       "path": "data/patterns_dll/6HP26A.dll",
@@ -1108,8 +1108,8 @@
     },
     {
       "path": "user_messages/english.lang",
-      "sha256": "a33ac7fbff674976326c2a70d60ff4a06c0422aeec1af1ce4468d9311033bf1d",
-      "size": 67847
+      "sha256": "63b9862a8596bfb0f0d2d77da4109d16752639e7887fdc1a9c2bb3a4f67fff8a",
+      "size": 69026
     },
     {
       "path": "user_messages/english.map_name",
@@ -1123,8 +1123,8 @@
     },
     {
       "path": "user_messages/polski.lang",
-      "sha256": "dbf82e7d3b506f85df2382651bf72f381d9052cd864b4e8bd6151e189ae271a4",
-      "size": 71922
+      "sha256": "b13e9bbf71099375b5875f1c2c1114eb97fe2a621746ce3d3574be6cadc02458",
+      "size": 73137
     },
     {
       "path": "user_messages/polski.map_name",
@@ -1132,6 +1132,6 @@
       "size": 5634839
     }
   ],
-  "files_digest": "ef34b2ce9de3a7f4c2e4b0be858ca40bb050628690612ffabfdd143c745f5f24",
-  "sig": "chdL4NaL+VALdtjnokVOjc5C+h2M6yB6/FkYrujAPF3VTncOp67XS8+JS66LGX66EzR7jhGnpru7zOxyMHBcIw=="
+  "files_digest": "878d97f8aa44125f6dd58e923dce963c74a1d062a4ac1ab9eb6219052aa02ee9",
+  "sig": "RJ1EnY2AN6b0Kv3LxKfXZKHqloCNC/tbS8laCnzgMIL5U0Up5f/o3G5eZwTSeqOymSSddolrB5qb89YpfAakgg=="
 }

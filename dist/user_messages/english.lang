@@ -828,6 +828,13 @@ GATE_RT_NETWORK=Internet connection disrupted. Sensitive functions are temporari
 GATE_RT_FORCED=A newer version is available. This version is no longer supported — save your work and update the application. Until then only saving is possible.
 GATE_RT_EXPIRED=This version has expired. Only saving your work is possible — please update the application.
 GATE_RT_BLOCKED=This function is unavailable in restricted mode. Save your work and restore the connection or update the application.
+GATE_RT_R_NET=No connection to the update server. Check your internet connection. Sensitive functions are on hold; you can still save your work.
+GATE_RT_R_TLS=The connection to the server is being intercepted by another program (e.g. encrypted-connection scanning in antivirus). Disable HTTPS scanning for MyPuppyD. Sensitive functions are on hold; you can still save your work.
+GATE_RT_R_TIME=Could not get the current time from the time server. Check that your firewall does not block HTTP (port 80). Sensitive functions are on hold; you can still save your work.
+GATE_RT_R_VERSION=Could not verify version information. Restart the program in a few minutes. Sensitive functions are on hold; you can still save your work.
+GATE_RT_R_INTEGRITY=Another program is interfering with MyPuppyD. Close background programs and restart the program. Sensitive functions are on hold; you can still save your work.
+GATE_RT_R_FILE=The program file is damaged or modified. Download MyPuppyD again. Sensitive functions are on hold; you can still save your work.
+GATE_RT_R_INTERNAL=Internal verification error. Restart the program. Sensitive functions are on hold; you can still save your work.
 # ── Older Windows (7 / 8.x) — see sys_check.h and gate_check.cpp::OldWindowsHint ──
 SYS_OLDWIN_STALE_A=This computer has not contacted Microsoft servers since
 SYS_OLDWIN_STALE_B= (Windows Update, automatic root certificate update, Microsoft antivirus signatures). On this Windows version ONE of these sources is enough: enable it, let it connect, then start the program again. Detected:

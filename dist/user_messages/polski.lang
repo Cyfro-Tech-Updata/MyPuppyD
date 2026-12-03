@@ -830,6 +830,13 @@ GATE_RT_NETWORK=Zakłócenie połączenia internetowego. Funkcje wrażliwe są c
 GATE_RT_FORCED=Dostępna jest nowsza wersja programu. Ta wersja nie jest już obsługiwana — zapisz pracę i zaktualizuj aplikację. Do tego czasu możliwy jest tylko zapis.
 GATE_RT_EXPIRED=Ta wersja programu wygasła. Możliwy jest wyłącznie zapis pracy — zaktualizuj aplikację.
 GATE_RT_BLOCKED=Ta funkcja jest niedostępna w trybie ograniczonym. Zapisz pracę i przywróć połączenie lub zaktualizuj aplikację.
+GATE_RT_R_NET=Brak połączenia z serwerem aktualizacji. Sprawdź połączenie z internetem. Funkcje wrażliwe są wstrzymane, pracę możesz zapisać.
+GATE_RT_R_TLS=Połączenie z serwerem jest przechwytywane przez inny program (np. skanowanie połączeń szyfrowanych w antywirusie). Wyłącz skanowanie HTTPS dla MyPuppyD. Funkcje wrażliwe są wstrzymane, pracę możesz zapisać.
+GATE_RT_R_TIME=Nie udało się pobrać aktualnej daty z serwera czasu. Sprawdź, czy zapora nie blokuje połączeń HTTP (port 80). Funkcje wrażliwe są wstrzymane, pracę możesz zapisać.
+GATE_RT_R_VERSION=Nie udało się zweryfikować informacji o wersji. Uruchom program ponownie za kilka minut. Funkcje wrażliwe są wstrzymane, pracę możesz zapisać.
+GATE_RT_R_INTEGRITY=Inny program ingeruje w działanie MyPuppyD. Zamknij programy działające w tle i uruchom program ponownie. Funkcje wrażliwe są wstrzymane, pracę możesz zapisać.
+GATE_RT_R_FILE=Plik programu jest uszkodzony lub zmieniony. Pobierz MyPuppyD ponownie. Funkcje wrażliwe są wstrzymane, pracę możesz zapisać.
+GATE_RT_R_INTERNAL=Wewnętrzny błąd weryfikacji. Uruchom program ponownie. Funkcje wrażliwe są wstrzymane, pracę możesz zapisać.
 # ── Starszy Windows (7 / 8.x) — patrz sys_check.h i gate_check.cpp::OldWindowsHint ──
 SYS_OLDWIN_STALE_A=Ten komputer od
 SYS_OLDWIN_STALE_B= nie łączył się z serwerami Microsoftu (Windows Update, automatyczna aktualizacja certyfikatów głównych, sygnatury antywirusa Microsoft). Na tej wersji systemu wystarczy JEDNO z tych źródeł: włącz je, pozwól mu się połączyć i uruchom program ponownie. Wykryto:
