@@ -1,0 +1,192 @@
+R"CHOREO(
+; ============================================================================
+; MyPuppyD - choreografia duszka agenta MCP (default.choreo)
+; ----------------------------------------------------------------------------
+; Kazda akcja agenta = jedno ZADANIE w kolejce. Zadanie = sekcja ponizej: kroki
+; wykonywane PO KOLEI (nastepny startuje po zakonczeniu poprzedniego). Krok z
+; "&" na koncu startuje razem z nastepnym (np. dymek w trakcie lotu).
+; Pierwsza i ostatnia linia pliku (R-CHOREO-nawias) to znaczniki dla
+; kompilatora - nie usuwac. Komentarz: ";" do konca linii.
+;
+; Wlasne zmiany: %LOCALAPPDATA%\MyPuppyD\choreo\user.choreo - sekcje z tego
+; pliku zastepuja sekcje domyslne, [globals] nadpisuje pojedyncze wartosci.
+; Zmiana pliku dziala po <= 3 s bez restartu (od nastepnego zdarzenia). Blad
+; skladni: zostaje poprzednia wersja, opis bledu w narzedziu MCP ui_status.
+;
+; Wartosci [globals] program przycina do bezpiecznych zakresow (ostrzezenie w
+; ui_status); dymek trwa najwyzej 8 s, jedno zdarzenie najwyzej 15 s.
+; Czasy w ms przy tempie x1 (tempo z Ustawien skaluje RUCH; czas czytania
+; skaluje sie tylko pierwiastkiem z tempa). Minima (globals) pilnuje program -
+; skrypt nie moze ich obejsc.
+;
+; Kroki:
+;   bubble text=<tekst> [sub=<tekst>] [hold=<ms>|0|read] [mode=new|update] [style=agent]
+;   fly target=<cel> [ms=<ms>] [curve=cubic|quart]   (blokuje do wyladowania)
+;   click                      pierscien klikniecia w miejscu kursora
+;   route [wait=1] [max=<ms>]  trasa do widzetu wg rodzaju akcji (zakladka/przycisk + klik)
+;   tab index=<n> [click=0|1]  klik zakladki i przelaczenie (gdy inna)
+;   loadmap                    pokaz mape zdarzenia w podgladzie (zasada "nie pod reka")
+;   reveal style=full|flash    odslona zmian w siatce (fala stara->nowa / jeden blysk)
+;   flash                      blysk zmian, gdy mapa jest juz wyswietlana (tryb Normalne)
+;   marquee [ms=<ms>]          przerywany obrys zmienionego zakresu (kursor TL->BR)
+;   chips                      chipy roznicy (Delta % i liczba komorek)
+;   follow target=head until=<kotwica>+<ms>   kursor za glowa fali
+;   spot on|off                przyciemnienie poza siatka
+;   thumb                      miniatura zmian do zasobnika
+;   tray add                   licznik mapy w zasobniku (run skryptu)
+;   card                       karta podsumowania / wycofania (run skryptu)
+;   commit                     Kalkulator: wpisana wartosc pola / zamkniecie okna dopiero teraz
+;   wait ms=<ms> | wait read | wait dur | wait at=<start|reveal|wave>+<ms>
+; Cele (target): tab:<n>  grid:<fx>,<fy>  bbox.tl|bbox.br|bbox.center  head
+;   calc.title  calc:<pole>  calc.apply:<axis|op|formula|last>
+; Warunki (if=): tabneeded inrun switch route dvalid view (z "!" = zaprzeczenie)
+; Zmienne: $caption $sub $field $what $map ; teksty z pliku jezyka: @KLUCZ
+; ============================================================================
+
+[globals]
+minima        = 1      ; 1 = twarde minima ponizej; 0 = czasy jak przed kolejka (TYLKO wersja Debug)
+max_px_frame  = 40     ; najwiekszy ruch kursora na klatke (x tempo)
+fly_min       = 320    ; najkrotszy przelot
+read_min      = 1200   ; najkrotszy czas czytania dymka (od konca pisania)
+read_base     = 500
+read_per_char = 30
+read_max      = 3000
+read_floor    = 900    ; podloga po skalowaniu tempem
+bubble_drift  = 6      ; dymek dryfuje za kursorem najwyzej tyle px na klatke
+spring        = 10     ; sztywnosc podazania za fala (rad/s)
+accel_floor   = 2      ; przyspieszenie kursora: najwyzej max(accel_floor, accel_rel * predkosc) px/klatke^2
+accel_rel     = 0.25
+gap           = 150    ; przerwa miedzy zadaniami
+run_full_maps = 3      ; pelne ujecia na poczatku runu skryptu
+run_budget    = 11500  ; karta podsumowania najpozniej tyle ms po koncu runu
+merge_reads   = 3      ; tryb Szybki: tyle odczytow w kolejce -> jeden dymek zbiorczy
+maps_merge_ms = 4000   ; odczyty map: kolejne w tym oknie zwiekszaja licznik w tym samym dymku (500..20000)
+maps_bubble_ms= 2500   ; odczyty map: czas dymka "Analizuje N wykrytych map" (800..8000)
+
+; ---- odczyty i inne akcje -------------------------------------------------
+[read]
+bubble  text=$caption hold=read &
+route   wait=1 max=4000
+wait    read
+wait    ms=150
+
+[maps.read]            ; odczyty map (pojedyncze, listy, serie): jeden dymek-licznik, bez przelotu i bez czekania agenta
+bubble  text=$caption hold=$mapsHold mode=update
+
+[detect.read]          ; detekcja w zakresie (detect_range / detect_compare): krotki dymek z wynikiem, bez animacji per kandydat
+bubble  text=$caption hold=$mapsHold mode=update
+
+[read.quick]           ; tryb Szybki: zalegla akcja - sam dymek
+bubble  text=$caption hold=read
+wait    read
+
+[merged]               ; tryb Szybki: kilka odczytow zwinietych w jeden dymek
+bubble  text=$caption hold=read
+wait    read
+
+[say]                  ; narracja agenta (ui_say)
+bubble  text=$caption hold=read style=agent
+wait    read
+wait    ms=150
+
+; ---- edycje map -----------------------------------------------------------
+[map.full]             ; pelna animacja: zakladka -> mapa -> spotlight, obrys, fala, chipy
+bubble  text=$caption sub=$sub hold=0 &     ; "&": animacja rusza od razu, podpis po przeczytaniu poprzedniego
+tray    add if=inrun
+fly     target=tab:1 curve=quart if=tabneeded
+fly     target=grid:0.45,0.25 if=!tabneeded
+tab     index=1
+loadmap
+reveal  style=full
+wait    at=reveal+220
+marquee ms=380
+wait    at=reveal+600
+chips
+follow  target=head until=wave+350
+spot    off
+thumb
+wait    at=wave+770
+
+[map.montage]          ; montaz / turbo (run skryptu, zaleglosc): jeden blysk, dymek-licznik w miejscu
+bubble  text=$caption hold=$mhold mode=update
+tray    add if=inrun
+tab     index=1 click=0 if=switch
+loadmap if=switch
+reveal  style=flash if=switch
+wait    dur
+
+[map.normal]           ; tryb Normalne: blysk + trasa + dymek
+flash
+route   wait=0 if=route
+bubble  text=$caption sub=$sub hold=1500 mode=$bmode
+wait    dur
+
+; ---- run skryptu (lua_run) -------------------------------------------------
+[run.begin]
+bubble  text=$caption hold=1500
+fly     target=grid:0.5,0.3
+wait    dur
+
+[run.end]
+card
+wait    dur
+
+[run.rollback]
+card
+wait    ms=600
+
+; ---- Kalkulator Edycji (calc_*) -------------------------------------------
+[calc.open]
+bubble  text=@GHS_CALC_OPEN hold=read &
+fly     target=calc.title
+click
+wait    read
+
+[calc.close]
+bubble  text=@GHS_CALC_CLOSE hold=read &
+fly     target=calc.title
+click
+commit                 ; okno zamyka sie dopiero po kliknieciu
+wait    read
+
+[calc.set]
+bubble  text=@GHS_CALC_SET sub=$sub hold=read &
+fly     target=calc:$field curve=quart
+click
+commit
+wait    read
+
+[calc.select]
+bubble  text=@GHS_CALC_SELECT sub=$sub hold=read &
+fly     target=tab:1 curve=quart if=tabneeded
+tab     index=1
+fly     target=grid:0.45,0.3
+click
+wait    read
+
+[calc.apply]
+bubble  text=@GHS_CALC_APPLY hold=read &
+fly     target=calc.apply:$what curve=quart
+click
+wait    read
+
+[calc.confirm]
+bubble  text=@GHS_CALC_CONFIRM hold=read &
+fly     target=calc.apply:last curve=quart
+click
+wait    read
+
+; ---- Kalkulator: zakladka Zmiana (mapy docelowe, zapis na wiele map) ---------
+[calc.change.target]
+bubble  text=@GHS_CHG_TARGET hold=read &
+fly     target=calc:$field curve=quart
+click
+wait    read
+
+; ---- Kalkulator: plan zaleznosci (przypisanie mapy do roli, bez zmiany danych map) ---
+[calc.change.depassign]
+bubble  text=@GHS_CHG_DEPASSIGN hold=read &
+fly     target=calc:$field curve=quart
+click
+wait    read
+)CHOREO"

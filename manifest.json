@@ -1,5 +1,5 @@
 {
-  "version": "0.1.0",
+  "version": "0.1.1",
   "files": [
     {
       "path": "data/patterns_dll/6HP26A.dll",
@@ -1102,19 +1102,64 @@
       "size": 177414
     },
     {
+      "path": "lua/lua_engine.pak",
+      "sha256": "aefa1b754b168febfc4c7efaa285379b93391e0b83308e7d9f3394f665170508",
+      "size": 383260
+    },
+    {
+      "path": "lua/user_messages/english.lang",
+      "sha256": "95b2cf646dc4a52b32cdce9d345e9ec39e811d6955d75e931663d3a723f68e6a",
+      "size": 64736
+    },
+    {
+      "path": "lua/user_messages/polski.lang",
+      "sha256": "14199619286b4b7e299e1e3ac8204c81e577c0c9179d37466c9fa71dde77d494",
+      "size": 65851
+    },
+    {
+      "path": "mcp/choreo/default.choreo",
+      "sha256": "030e392ca8ef712442488301a83c4bdaea098242e4fb84cf82efe61a64d5fbd0",
+      "size": 7499
+    },
+    {
+      "path": "mcp/mcp_server.pak",
+      "sha256": "7205334011240a1b1f3e954e158bbc6460c7bc02119faff54e0cef764ff1431e",
+      "size": 468888
+    },
+    {
+      "path": "mcp/user_messages/english.lang",
+      "sha256": "c6185a67b228806d129db7bb0ae619b8936e50d4d4f5cff73f8fcc24328f6f9e",
+      "size": 74500
+    },
+    {
+      "path": "mcp/user_messages/polski.lang",
+      "sha256": "33a2a72a5284ef9d88e618a2f74eb36f5dc3e18f29e83068c90f1e749439eb51",
+      "size": 75610
+    },
+    {
+      "path": "user_messages/english.dep",
+      "sha256": "95319b50e76f389ae32656ee0ec98b8271306c2402134fa2398049204b1be05b",
+      "size": 72971
+    },
+    {
       "path": "user_messages/english.dtc",
       "sha256": "9b6a73400a6f142d97f7f994145ac4debbdd7606c4f69fd3876407394fc5f3b5",
       "size": 952138
     },
     {
       "path": "user_messages/english.lang",
-      "sha256": "63b9862a8596bfb0f0d2d77da4109d16752639e7887fdc1a9c2bb3a4f67fff8a",
-      "size": 69026
+      "sha256": "61f61f18d8af6543a02234e5742b4348f0e4b7186387c19c227d5da662d84694",
+      "size": 126250
     },
     {
       "path": "user_messages/english.map_name",
-      "sha256": "758b727ed2b0a71316b32dc46a13b417406b64d9ff0c519a4179814ac1366923",
-      "size": 5124071
+      "sha256": "badaf5c72fa4b2d670d2e844607d0b5249ce1841d97d37a3cc9cac7a3df636b4",
+      "size": 5124177
+    },
+    {
+      "path": "user_messages/polski.dep",
+      "sha256": "6aac846cc42d5640d5e1f48576c12238bb74108f9a020e622c161207a3a20f2d",
+      "size": 76490
     },
     {
       "path": "user_messages/polski.dtc",
@@ -1123,15 +1168,15 @@
     },
     {
       "path": "user_messages/polski.lang",
-      "sha256": "b13e9bbf71099375b5875f1c2c1114eb97fe2a621746ce3d3574be6cadc02458",
-      "size": 73137
+      "sha256": "f8b5363a4cb683aef0eaee88cbb90a1a363a9e6abebbb17423872a69f58358c9",
+      "size": 134385
     },
     {
       "path": "user_messages/polski.map_name",
-      "sha256": "05df8cb69be95e4c7d47a3e866e191da95bc56866672b562dc37c41243e91337",
-      "size": 5634839
+      "sha256": "1028e1a2e93f0252178b702530d345297d3a265c29684ab52d6f1d7f7c1318a4",
+      "size": 5634945
     }
   ],
-  "files_digest": "878d97f8aa44125f6dd58e923dce963c74a1d062a4ac1ab9eb6219052aa02ee9",
-  "sig": "5vUCTEWTso45RXRx9j4bV71nVLN5FPB5sEgSQhkDvYZVt0Rie7XazmGJJilj7hRamK/yMy81EDF7Zu+Xe63WhA=="
+  "files_digest": "40a0a7fc2d041ed1d78dfc3fa75818a6c48cd68fd93b5baf2c55e3a1c90406af",
+  "sig": "uVbuy5lWVIJnOIWh7jbvrBFp8uYWQuTb/UuJXv9PPzDbLeA7PaWneKibphwZNNgS6JKnmh8yjGNOMPnG4X6xHw=="
 }
