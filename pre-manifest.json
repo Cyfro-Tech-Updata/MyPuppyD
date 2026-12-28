@@ -1103,8 +1103,8 @@
     },
     {
       "path": "lua/lua_engine.pak",
-      "sha256": "6f0061c11fe828b1b353d6f2452b460b302461af80f634a782fbd298439e7170",
-      "size": 383428
+      "sha256": "443a04365418b249cea324eb5b106b6bfa09da3e629ac98df852895f0d10bd5f",
+      "size": 383356
     },
     {
       "path": "lua/user_messages/english.lang",
@@ -1123,8 +1123,8 @@
     },
     {
       "path": "mcp/mcp_server.pak",
-      "sha256": "4da5df8222b7fee5c11b929f1bca3861c6da43bcd9a9bb9e779d75c501e20886",
-      "size": 469020
+      "sha256": "ea6dc8024cd076a5dd42abce3bc8ab652db491c2995be49a9c8fa0dd8a04c807",
+      "size": 468824
     },
     {
       "path": "mcp/user_messages/english.lang",
@@ -1177,6 +1177,6 @@
       "size": 5634945
     }
   ],
-  "files_digest": "7e7475410d50c253d1bc9cb39008ddad9720c269ad769033771c24d0335bcc50",
-  "sig": "+ANyNw89/98SKa1m59Dswc0rebwy+unc+rnQG3YXRn7I3Ht8VCgRRsAPVlrhgTuIEHXTEpw331N1HFf5r//sbA=="
+  "files_digest": "469221db2107674d4355445e07088782262e5efc52755bc82dc959335967f238",
+  "sig": "yt04E5nNmAs6u0rQBExbsudHUzzkmoqQ+2KwWoqs/P3PCj8XWDe1Yi26a1BTM62UgEyXEiLonLPOlWuUR4Rp+w=="
 }

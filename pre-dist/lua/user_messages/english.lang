@@ -1,0 +1,815 @@
+# MyPuppyD — Lua module: English texts (UTF-8 without BOM, LF). File next to the exe: lua\user_messages\english.lang
+# KEY=value; "\n" = new line. Format specifiers (%d, %s, %ls…) must stay the same and in the same order.
+# Check: python addons/common/addon_lang_tool.py check
+
+# ── Panel modułu Lua (okno „Lua — moduł skryptów”) ──
+LUAP_GRP_BUILTIN=Ready-made automations
+LUAP_GRP_USER=My scripts
+LUAP_BADGE_READ=REPORT
+LUAP_BADGE_EDIT=EDIT
+LUAP_NEW=New
+LUAP_DUP=Duplicate
+LUAP_DEL=Delete
+LUAP_RUN=▶  Run  (F5)
+LUAP_RUNNING=Running…
+LUAP_CHECK=Check syntax
+LUAP_SAVE=Save  (Ctrl+S)
+LUAP_FOLDER=Scripts folder
+LUAP_API=API help
+LUAP_PARAMS=Parameters
+LUAP_NOPARAMS=This script has no parameters — just run it.
+LUAP_CODE=Script code
+LUAP_OUTPUT=Output
+LUAP_RO_BUILTIN=Built-in — read-only. Click “Duplicate” to make your own version.
+LUAP_USER_SCRIPT=Your own script — you can edit and save it.
+LUAP_LIC_ON=Lua license active — scripts can modify maps (changes go to the project history).
+LUAP_LIC_OFF=Read-only mode: reports and Simulate work; editing maps and New/Duplicate/Save/Delete require a Lua license (Add-ons → Lua menu).
+LUAP_ST_OK=✔ Done · write operations: %lld · %llu ms
+LUAP_ST_ERR=✖ Script error · write operations before the error: %lld · %llu ms
+LUAP_ST_SYNTAX_OK=✔ Syntax OK
+LUAP_ST_SAVED=✔ Saved
+LUAP_ASK_SAVE=The script has unsaved changes. Save them?
+LUAP_ASK_DEL=Delete script “%ls”? (a copy stays for 30 days in the “kopie” subfolder of the scripts folder)
+LUAP_BUSY=Wait for the script to finish.
+LUAP_DRY=◇  Simulate  (Shift+F5)
+LUAP_DRYING=Simulating…
+LUAP_ST_DRY=◇ Simulation — nothing saved · %lld cells in %d maps would change · %llu ms
+LUAP_ST_DRY_ERR=✖ Simulation stopped with an error — nothing saved · %lld cells in %d maps · %llu ms
+LUAP_DRY_HDR=── Simulation: maps that would change (project unchanged) ──
+LUAP_DRY_LINE=%lld cells, change %+.2f%% … %+.2f%%
+LUAP_DRY_LINE_NOPCT=%lld cells
+LUAP_DRY_NONE=No changes — the script would not write anything.
+LUAP_ERR_START=Failed to start the Lua module: 
+LUAP_TEMPLATE_TITLE=My script
+LUAP_COPY_SUFFIX= (copy)
+LUAP_EMPTY_OUT=(the script printed nothing)
+LUAP_HINT=Pick a script from the list, set the parameters and click “Run”.
+LUAP_STOP=■  Stop
+LUAP_STOPPING=Stopping the script…
+LUAP_ST_STOPPED=■ Stopped — this run's writes were rolled back, project as before the run · %llu ms
+LUAP_CONFIRM_RUN=Script “%ls” WILL CHANGE the project's maps.\n\nSimulation: %lld cells in %d maps would change.\n\nChanges can be undone (History on the Main tab or the “Restore original” script). Scripts do not fix the checksum — check it in the application after editing.\n\nRun it?
+LUAP_CONFIRM_DONTASK=Don't ask again in this session
+LUAP_CONFIRM_SIMERR=The simulation failed — the script was NOT run. Check the parameters.
+LUAP_CONFIRMING=Simulating before the run…
+LUAP_ENTER_EDIT=Enter does not run an EDIT script — use “Run” (F5) or “Simulate” (Shift+F5).
+LUAP_NOLIC_ASK=Read-only mode: no Lua license — writing maps is disabled.\n\nRun a Simulation to see what the script would change (project unchanged)?\n\nActivate or order the license in the license window (button below, or Add-ons → Lua → License → “Order license”).
+LUAP_ST_NOLIC=Read-only mode: no Lua license — writing maps is disabled. Use Simulate to see the effect, or activate / order the license (“License — activate / order” button).
+LUAP_ERR_DIED=The Lua module stopped responding — script aborted; this run's writes were rolled back by the application.
+LUAP_ST_ROLLEDBACK=✖ Script aborted — this run's writes were ROLLED BACK · %llu ms
+LUAP_DRY_NOTE=◇ SIMULATION — project unchanged; the script's messages describe changes that WOULD happen.
+LUAP_ERR_DIED_DRY=The Lua module stopped responding during the Simulation — nothing was saved, the script was NOT run. Try again.
+LUAP_LIC_BTN=License — activate / order
+LUAP_NOLIC_BTN_SIM=◇ Run Simulation
+LUAP_NOLIC_BTN_LIC=Lua license — activate / order
+LUAP_UNDO=↶ Undo last run
+LUAP_UNDO_ASK=Undo the changes of script “%ls”?\n\n%lld cells in %d maps will return to their state before the run.\n%lld cells changed later will stay as they are.
+LUAP_ST_UNDONE=↶ Run undone: %lld cells restored, %lld skipped (changed later)
+LUAP_UNDO_CONFLICT=Nothing to undo — all cells written by the script were changed again later.
+LUAP_UNDO_NONE=Cannot undo the run: %ls
+LUAP_ST_STOPPED_DRY=■ Simulation stopped — nothing was saved · %llu ms
+LUAP_CONFIRM_NOTES=Script “%ls” WILL ADD notes to the project (map values will not change).\n\nNotes added by the script can be removed later by a script or via MCP (annotate_map). The checksum is not touched.\n\nRun it?
+LUAP_CONFIRM_SNAP=Script “%ls” WILL SAVE a project snapshot — a new version marked ◆ (current version and map values unchanged).\n\nDelete a snapshot in the application: Files → Versions → Delete version.\n\nRun it?
+LUAP_TAG_STOPPED=[stopped] 
+LUAP_TAG_ERROR=[error] 
+LUAP_TEMPLATE_DESC=Description: what this script does.
+LUAP_TEMPLATE_PARAM=Text to search for (name, category, address)
+LUAP_TEMPLATE_API=API: the “API help” button. Row/column indexes from 1.
+LUAP_GRP_HINT=Group “%ls”: click the header or press Enter / Space to collapse or expand it (← collapses, → expands).
+
+# ── Gotowe automatyzacje: nazwy (@name), opisy (@desc) i parametry (@param) — klucze S_<SKRYPT>_NAME/_DESC/_P_<PARAMETR> ──
+S_RAPORT_PROJEKTU_NAME=Project report
+S_RAPORT_PROJEKTU_DESC=ECU, number of maps, maps by category and maps already changed in this version (read-only).
+S_RAPORT_ZMIAN_NAME=Change report (ORI → MOD)
+S_RAPORT_ZMIAN_DESC=Every changed map: how many cells, min/max before and after, and the largest change in %.
+S_RAPORT_STAGE1_NAME=Stage 1 targets report
+S_RAPORT_STAGE1_DESC=Maps relevant for Stage 1 (torque, injection quantity, smoke, boost, rail) with min/max/average.
+S_RAPORT_STAGE1_P_ETAP=Stage (1 or 2 — stage 2 adds N75/VNT and EGR)
+S_KONTROLA_PO_EDYCJI_NAME=Post-edit check
+S_KONTROLA_PO_EDYCJI_DESC=Looks for “spikes” in changed maps (cells that stand out from their neighbours and were not there in the original) and for maps that are no longer monotonic.
+S_KONTROLA_PO_EDYCJI_P_PROG=Deviation threshold from the neighbour average [%]
+S_SZUKAJ_MAP_NAME=Find maps
+S_SZUKAJ_MAP_DESC=Finds maps by name, category, ID or address and prints size, type and value range.
+S_SZUKAJ_MAP_P_FRAZA=Text to search for
+S_SZUKAJ_MAP_P_LIMIT=Max. number of results
+S_POROWNAJ_MAPE_NAME=Compare a map with the original
+S_POROWNAJ_MAPE_DESC=Prints the original and current grids and the difference in % for one map.
+S_POROWNAJ_MAPE_P_MAPA=Map address (e.g. 1C4A2)
+S_POROWNAJ_MAPE_P_KOLUMN=How many columns to show
+S_STAGE1_DIESEL_NAME=Stage 1 diesel (template)
+S_STAGE1_DIESEL_DESC=Sets torque limiters, injection quantity/smoke limiters and boost to ORIGINAL + the given %. Picks maps by category, and when a map has no category — by name (PL/EN/DE). Running it again gives the same result (no accumulation). Skips protective maps (temperatures, gearbox, rpm, altitude, start of injection) and non-performance maps.
+S_STAGE1_DIESEL_P_MOMENT=Torque limiter [+% vs original, −30…30]
+S_STAGE1_DIESEL_P_DAWKA=Injection quantity and smoke limiter [+% vs original, −30…30]
+S_STAGE1_DIESEL_P_DOLADOWANIE=Boost target and max. boost [+% vs original, −30…20]
+S_STAGE1_DIESEL_P_RAIL=Rail pressure [+%] (0 = unchanged; careful, max. 5)
+S_STAGE1_DIESEL_P_MAKS=Max. number of maps per group (0 = all)
+S_STAGE1_DIESEL_P_PO_NAZWIE=Select by automatic name (po_nazwie): 1 = also maps without a category with a name assigned by detection (uncertain)
+S_STAGE1_DIESEL_P_MIGAWKA=1 = save a “before Stage 1” snapshot before the changes (version to compare / restore)
+S_STAGE1_DEMO_NAME=Stage 1 (demo)
+S_STAGE1_DEMO_DESC=Short demonstration: sets a few performance limiters (torque, injection quantity/smoke, boost) to the original + a small %. Works on diesel and petrol; maps by category or by name. No accumulation; skips protective maps, rail, ignition, lambda and control maps. Calculates from the original — after Stage 1 it replaces its values in these maps.
+S_STAGE1_DEMO_P_PROCENT=Increase [% vs original, 0…15]
+S_STAGE1_DEMO_P_LIMIT=How many maps to change [1…50]
+S_STAGE1_DEMO_P_PO_NAZWIE=Select by automatic name (po_nazwie): 1 = also maps without a category with a name assigned by detection (uncertain)
+S_WYGLADZ_MAPE_NAME=Smooth a map
+S_WYGLADZ_MAPE_DESC=Smooths map values (3×3 neighbour average) with the given strength; useful after manually raising parts of a map.
+S_WYGLADZ_MAPE_P_MAPA=Map address (e.g. 1C4A2)
+S_WYGLADZ_MAPE_P_SILA=Smoothing strength [0–100 %]
+S_WYGLADZ_MAPE_P_PRZEJSCIA=Number of passes
+S_PRZYWROC_ORYGINAL_NAME=Restore original
+S_PRZYWROC_ORYGINAL_DESC=Reverts the given map, or all maps of a category, to the original values (the change is recorded in the history).
+S_PRZYWROC_ORYGINAL_P_MAPA=Map address (empty = use the category)
+S_PRZYWROC_ORYGINAL_P_KATEGORIA=Category code, e.g. TORQUE_LIMITER (empty = map only)
+S_OGRANICZ_KATEGORIE_NAME=Clamp values in a category
+S_OGRANICZ_KATEGORIE_DESC=Clamps all maps of the given category to the range [min, max] — e.g. a safe boost ceiling.
+S_OGRANICZ_KATEGORIE_P_KATEGORIA=Category code
+S_OGRANICZ_KATEGORIE_P_MAX=Upper limit (empty = none)
+S_OGRANICZ_KATEGORIE_P_MIN=Lower limit (empty = none)
+S_CHECKLISTA_MAP_NAME=Tuning map checklist
+S_CHECKLISTA_MAP_DESC=Categories required for the given fuel: how many maps and how many are already changed. Read-only.
+S_CHECKLISTA_MAP_P_PALIWO=auto|diesel|benzyna (petrol)
+S_LISTA_ZMIENIONYCH_KOMOREK_NAME=Changed cells list
+S_LISTA_ZMIENIONYCH_KOMOREK_DESC=Cells that differ from the original: position, ori→cur, % and axis values. Read-only.
+S_LISTA_ZMIENIONYCH_KOMOREK_P_MAPA=Map address (empty = all changed)
+S_LISTA_ZMIENIONYCH_KOMOREK_P_LIMIT=Max. cells
+S_ROZKLAD_ZMIAN_NAME=Distribution of changes in the project
+S_ROZKLAD_ZMIAN_DESC=Histogram of changes in %, the largest cells and the average change per category. Read-only.
+S_ROZKLAD_ZMIAN_P_TOP=How many of the largest cells to show
+S_RAPORT_OSI_NAME=Map axes and maps sharing an axis
+S_RAPORT_OSI_DESC=X/Y axes of a map (units, step, monotonicity) and maps with an identical axis. Read-only.
+S_RAPORT_OSI_P_MAPA=Map address
+S_RAPORT_OSI_P_ZAKRES=Address range to search for a shared axis
+S_NIESPOJNE_KOPIE_NAME=Inconsistent map copies
+S_NIESPOJNE_KOPIE_DESC=Groups of maps with the same category/size/type where some are changed and some are not. Read-only.
+S_NIESPOJNE_KOPIE_P_KATEGORIA=Category code (empty = all)
+S_SPOJNOSC_STAGE_DIESEL_NAME=Change consistency (diesel)
+S_SPOJNOSC_STAGE_DIESEL_DESC=Indicative warnings about an inconsistent Stage (torque/injection quantity/smoke/boost/rail). Read-only.
+S_SPOJNOSC_STAGE_DIESEL_P_PROG=Threshold for treating a category as changed [%]
+S_SPOJNOSC_STAGE_BENZYNA_NAME=Change consistency (petrol)
+S_SPOJNOSC_STAGE_BENZYNA_DESC=Indicative warnings for a petrol Stage (load/boost/ignition/lambda). Read-only.
+S_SPOJNOSC_STAGE_BENZYNA_P_PROG=Threshold [%]
+S_POROWNAJ_WERSJE_NAME=Compare project versions
+S_POROWNAJ_WERSJE_DESC=Differences between versions: how many cells and the max. % per map. Read-only.
+S_POROWNAJ_WERSJE_P_WERSJA=Version id to compare (empty = previous)
+S_POROWNAJ_WERSJE_P_MAPA=Limit to one map (empty = all changed)
+S_ZAPAS_TYPU_NAME=Data type headroom
+S_ZAPAS_TYPU_DESC=How much is left to the data type ceiling in the maps — check BEFORE scaling. Read-only.
+S_ZAPAS_TYPU_P_KATEGORIA=Category code (empty = changed maps)
+S_ZAPAS_TYPU_P_PROG=Warn when headroom < prog [%]
+S_EKSPORT_CSV_MAPY_NAME=Export a map as text (CSV)
+S_EKSPORT_CSV_MAPY_DESC=Prints the map as CSV to copy into a spreadsheet (no file is written). Read-only.
+S_EKSPORT_CSV_MAPY_P_MAPA=Map address
+S_EKSPORT_CSV_MAPY_P_SEP=Column separator
+S_EKSPORT_CSV_MAPY_P_DZIESIETNY=Decimal separator
+S_MAPY_BEZ_KATEGORII_NAME=Maps without a category + suggestions
+S_MAPY_BEZ_KATEGORII_DESC=Maps without an assigned category and the suggested code (from the name/ID). Read-only.
+S_MAPY_BEZ_KATEGORII_P_LIMIT=Max. maps
+S_WYGLADZ_ZMIANY_NAME=Smooth changed areas only
+S_WYGLADZ_ZMIANY_DESC=Smooths (3×3) only cells changed vs the original (plus a margin); the rest stays untouched. WRITES.
+S_WYGLADZ_ZMIANY_P_KATEGORIA=Category code (empty = all changed)
+S_WYGLADZ_ZMIANY_P_SILA=Smoothing strength [0–100 %]
+S_WYGLADZ_ZMIANY_P_OTOCZKA=Margin width in cells
+S_INTERPOLACJA_BLOKU_NAME=Block interpolation
+S_INTERPOLACJA_BLOKU_DESC=Fills the inside of a block by interpolating from its edges (the edges stay). WRITES.
+S_INTERPOLACJA_BLOKU_P_MAPA=Map address
+S_INTERPOLACJA_BLOKU_P_W0=Start row (from 1)
+S_INTERPOLACJA_BLOKU_P_K0=Start column
+S_INTERPOLACJA_BLOKU_P_W1=End row
+S_INTERPOLACJA_BLOKU_P_K1=End column
+S_INTERPOLACJA_BLOKU_P_TRYB=dwuliniowa (bilinear)|wiersze (rows)|kolumny (columns)
+S_INTERPOLACJA_BLOKU_P_OSIE=1 = weights by axis values
+S_KOPIUJ_MAPE_DO_MAPY_NAME=Copy a map to a map
+S_KOPIUJ_MAPE_DO_MAPY_DESC=Copies the source map into the target map (matched by axes, blended by percentage). WRITES.
+S_KOPIUJ_MAPE_DO_MAPY_P_ZRODLO=Source map address
+S_KOPIUJ_MAPE_DO_MAPY_P_CEL=Target map address
+S_KOPIUJ_MAPE_DO_MAPY_P_Z_ORYGINALU=1 = read the source from the original
+S_KOPIUJ_MAPE_DO_MAPY_P_PROCENT=Transfer strength [%]
+S_SYNCHRONIZUJ_BLIZNIAKI_NAME=Apply a change to map copies
+S_SYNCHRONIZUJ_BLIZNIAKI_DESC=Applies a map change to its twins (same category/size/type). WRITES.
+S_SYNCHRONIZUJ_BLIZNIAKI_P_MAPA=Source map address (changed)
+S_SYNCHRONIZUJ_BLIZNIAKI_P_TRYB=proporcja (ratio)|roznica (difference)
+S_SYNCHRONIZUJ_BLIZNIAKI_P_WYMAGAJ_OSI=1 = only copies with identical axes
+S_SYNCHRONIZUJ_BLIZNIAKI_P_NADPISZ=1 = also copies that are already changed
+S_SKALUJ_OD_OSI_NAME=Scale from an axis threshold
+S_SKALUJ_OD_OSI_DESC=Cells above an axis threshold (e.g. rpm) = ORIGINAL × (1 + % with a ramp). No accumulation; when a category is selected, protective maps are skipped. Calculates from the original, so it REPLACES earlier changes of these cells (e.g. Stage 1) — run it as the only correction of a given map. WRITES.
+S_SKALUJ_OD_OSI_P_MAPA=Map address (or category)
+S_SKALUJ_OD_OSI_P_KATEGORIA=Category code (instead of mapa)
+S_SKALUJ_OD_OSI_P_OS=x|y
+S_SKALUJ_OD_OSI_P_OD=Axis value threshold
+S_SKALUJ_OD_OSI_P_PROCENT=Max. increase [%]
+S_SKALUJ_OD_OSI_P_RAMPA=Number of ramp-up breakpoints
+S_SKALUJ_OKNO_OSI_NAME=Scale a load window
+S_SKALUJ_OKNO_OSI_DESC=Cells inside the X/Y axis window = ORIGINAL × (1 + %), with blurred edges. No accumulation; when a category is selected, protective maps are skipped. Calculates from the original, so it REPLACES earlier changes of the cells in the window (e.g. Stage 1). WRITES.
+S_SKALUJ_OKNO_OSI_P_MAPA=Map address (or category)
+S_SKALUJ_OKNO_OSI_P_KATEGORIA=Category code
+S_SKALUJ_OKNO_OSI_P_X_OD=X axis lower limit (empty = none)
+S_SKALUJ_OKNO_OSI_P_X_DO=X axis upper limit
+S_SKALUJ_OKNO_OSI_P_Y_OD=Y axis lower limit
+S_SKALUJ_OKNO_OSI_P_Y_DO=Y axis upper limit
+S_SKALUJ_OKNO_OSI_P_PROCENT=Increase [%]
+S_SKALUJ_OKNO_OSI_P_ROZMYCIE=Blur breakpoints around the window
+S_LIMIT_PRZYROSTU_NAME=Change limiter vs the original
+S_LIMIT_PRZYROSTU_DESC=Clamps changed maps to [ori-|ori|*minus, ori+|ori|*plus]. WRITES.
+S_LIMIT_PRZYROSTU_P_KATEGORIA=Category code (empty = all changed)
+S_LIMIT_PRZYROSTU_P_MAX_PLUS=Max. increase [%]
+S_LIMIT_PRZYROSTU_P_MAX_MINUS=Max. decrease [%]
+S_WYMUS_MONOTONICZNOSC_NAME=Enforce monotonicity
+S_WYMUS_MONOTONICZNOSC_DESC=Enforces the direction of the original in changed cells (running max/min). WRITES.
+S_WYMUS_MONOTONICZNOSC_P_MAPA=Map address (or category)
+S_WYMUS_MONOTONICZNOSC_P_KATEGORIA=Category code
+S_WYMUS_MONOTONICZNOSC_P_KIERUNEK=wiersze (rows)|kolumny (columns)
+S_WYMUS_MONOTONICZNOSC_P_TYLKO_ZMIENIONE=1 = only changed cells
+S_PRZYWROC_POZA_OKNEM_NAME=Keep stock values outside an area
+S_PRZYWROC_POZA_OKNEM_DESC=Restores the original in cells whose axis value is on the given side of the threshold. WRITES.
+S_PRZYWROC_POZA_OKNEM_P_MAPA=Map address (or category)
+S_PRZYWROC_POZA_OKNEM_P_KATEGORIA=Category code
+S_PRZYWROC_POZA_OKNEM_P_OS=x|y
+S_PRZYWROC_POZA_OKNEM_P_PROG=Axis threshold
+S_PRZYWROC_POZA_OKNEM_P_STRONA=ponizej (below)|powyzej (above)
+S_ZAOKRAGLIJ_WARTOSCI_NAME=Round values
+S_ZAOKRAGLIJ_WARTOSCI_DESC=Rounds map values to multiples of a step. WRITES.
+S_ZAOKRAGLIJ_WARTOSCI_P_MAPA=Map address (or category)
+S_ZAOKRAGLIJ_WARTOSCI_P_KATEGORIA=Category code
+S_ZAOKRAGLIJ_WARTOSCI_P_KROK=Rounding step (>0)
+S_ZAOKRAGLIJ_WARTOSCI_P_TYLKO_ZMIENIONE=1 = only changed cells
+S_STAGE1_BENZYNA_NAME=Stage 1 petrol (template)
+S_STAGE1_BENZYNA_DESC=Sets load/cylinder filling, boost and torque limiters to ORIGINAL + %. Maps by category, and without a category — by name (PL/EN/DE, e.g. ldrxn, rlmax, Ladedruck, Füllung). Ignition and lambda are disabled by default (explicit parameter, small limit). No accumulation; skips protective maps. WRITES.
+S_STAGE1_BENZYNA_P_OBCIAZENIE=Load / cylinder filling target [+% vs original, −30…20]
+S_STAGE1_BENZYNA_P_DOLADOWANIE=Boost target and limit [+% vs original, −30…20]
+S_STAGE1_BENZYNA_P_MOMENT=Torque limiter [+% vs original, −30…30]
+S_STAGE1_BENZYNA_P_ZAPLON=Ignition advance (experimental, only based on logs) [+° vs original, 0 = unchanged, max. 1.5]
+S_STAGE1_BENZYNA_P_LAMBDA=Full-load lambda [% vs original, negative = richer, 0 = unchanged, −3…0]
+S_STAGE1_BENZYNA_P_MAKS=Max. maps per group (0 = all)
+S_STAGE1_BENZYNA_P_PO_NAZWIE=Select by automatic name (po_nazwie): 1 = also maps without a category with a name assigned by detection (uncertain)
+S_STAGE1_BENZYNA_P_WYMUS=1 = run on diesel too
+S_STAGE1_BENZYNA_P_MIGAWKA=1 = save a “before Stage 1” snapshot before the changes (version to compare / restore)
+S_WALIDACJA_STROJENIA_NAME=Tune validation
+S_WALIDACJA_STROJENIA_DESC=Checks changed maps: type overflow, zeroing, new spikes and steps, lost monotonicity, large changes, changed protective and excluded maps, axes, map copies and Stage consistency. Verdict: ok / to check / errors. Read-only.
+S_WALIDACJA_STROJENIA_P_KATEGORIA=Category code (empty = all changed maps)
+S_WALIDACJA_STROJENIA_P_MAPY=Map addresses separated by commas (empty = changed maps)
+S_WALIDACJA_STROJENIA_P_SZPILKA=New spike threshold [% deviation from neighbours]
+S_WALIDACJA_STROJENIA_P_DUZA_ZMIANA=Large change threshold [% vs the original]
+S_WALIDACJA_STROJENIA_P_ZAPAS=Minimum headroom to the data type ceiling [%]
+S_WALIDACJA_STROJENIA_P_MAKS_MAP=Max. number of checked maps
+S_HISTORIA_MAPY_NAME=Map history
+S_HISTORIA_MAPY_DESC=Change history entries (current version): date, source (manual / MCP / Lua / undo), description and number of cells; for the latest entry — cells before → after. Read-only.
+S_HISTORIA_MAPY_P_MAPA=Map address (empty = whole project)
+S_HISTORIA_MAPY_P_LIMIT=How many entries
+S_HISTORIA_MAPY_P_ZRODLO=all|manual|mcp|lua
+S_RAPORT_ZRODEL_ZMIAN_NAME=Who changed the project
+S_RAPORT_ZRODEL_ZMIAN_DESC=Summary of the current version history: number of entries and cells by source (manual / MCP / Lua / undos) and by map; undone operations listed separately. Read-only.
+S_RAPORT_ZRODEL_ZMIAN_P_DNI=Period [days] (0 = whole history)
+S_NOTATKI_PROJEKTU_NAME=Project notes
+S_NOTATKI_PROJEKTU_DESC=All project notes: map, cell, source and date; notes of maps missing from the active map file — at the end. Read-only.
+S_NOTATKI_PROJEKTU_P_SZUKAJ=Phrase in the text (empty = all)
+S_OZNACZ_PROBLEMY_NAME=Mark problems with notes
+S_OZNACZ_PROBLEMY_DESC=Runs tune validation and adds “[walidacja] …” notes to maps/cells with findings from the given level up; replaces earlier validation notes at those places. In Simulation it only counts.
+S_OZNACZ_PROBLEMY_P_POZIOM=Lowest level: blad (error)|ostrzezenie (warning)|info
+S_OZNACZ_PROBLEMY_P_MAKS=Max. number of notes
+S_MIGAWKA_NAME=Save a project snapshot
+S_MIGAWKA_DESC=Saves a copy of the current version as a new snapshot version (◆ in the version list). The current version stays unchanged. Restore: MCP snapshot_restore or in the application (Files → Versions).
+S_MIGAWKA_P_NAZWA=Snapshot name (1–64 characters)
+S_MIGAWKA_P_OPIS=Description (optional)
+
+# ── Pomoc API (przycisk „Pomoc API”, lua_describe/lua_template w MCP) ──
+API_01=API HELP — MyPuppyD Lua scripts (sandbox: no files/network; row/column indexes from 1)
+API_02=Script parameters: header  -- @param key=default Description   →  in code  P.key  (text)
+API_03=  mpd.num('key', default, min, max)  number from a parameter; “10%” and “1,5” accepted; an invalid value = a clear error
+API_04=
+API_05=── PROJECT ────────────────────────────────────────────────────────────────
+API_06=  mpd.project()            table: path, ecu, brand, fuel, maps, categories[{category,count}]
+API_07=  mpd.ecu()                recognized ECU: ecu, sw, hw, brand …
+API_08=  mpd.fuel()               'diesel' | 'benzyna' (petrol) | nil (from the project or the ECU name)
+API_09=  mpd.maps_count()         number of maps in the active map file
+API_10=  mpd.versions()           project versions [{id,name,changes,created,current}]
+API_11=  mpd.dry()                true in Simulation mode (nothing is written)
+API_12=  mpd.would(a, b)          a normally, b in Simulation — e.g. mpd.would('set','would set')
+API_13=
+API_14=── FINDING MAPS ───────────────────────────────────────────────────────────
+API_15=  mpd.maps(phrase)         maps matching the phrase (name/category/id/address; '' = all)
+API_16=                           [{address,name,id,category,x,y,type,unit}]
+API_17=  mpd.find(phrase)         addresses only
+API_18=  mpd.by_cat(CODE)         maps of one category (e.g. 'TORQUE_LIMITER')
+API_19=  mpd.cats({CODE,…})       maps of several categories
+API_20=  mpd.categories()         categories in the project [{category,count}]
+API_21=  mpd.targets(stage) / mpd.stage_targets(stage)   maps relevant for Stage 1/2 (full / addresses only)
+API_22=  mpd.stage_select(groups, want)  Stage 1 map selection: category → PL/EN/DE name; returns sel, protective, skipped, number of maps
+API_23=  mpd.context(map, range)        neighbouring maps ±range bytes
+API_24=  mpd.twins(map)                 map copies (same category, size and type)
+API_25=  mpd.suggest(map)               suggested category {suggestedCode,name,source}
+API_26=  mpd.is_protective(map)         true, reason — protective map (temperatures, gearbox, rpm, altitude, SOI…)
+API_27=  mpd.is_rail(map)               true — rail pressure map
+API_28=  mpd.cat_blocked(CODE)          true — category excluded from automation (EGR/DPF/speed limiter)
+API_29=
+API_30=── READING A MAP ──────────────────────────────────────────────────────────
+API_31=  mpd.info(map)            metadata + statistics {address,name,id,category,x,y,type,unit,min,max,mean}
+API_32=  mpd.stats(map)           min, max, mean (3 values)
+API_33=  mpd.axis(map)            axes {x={…}, y={…}};   mpd.axes(map) → xs, ys (always complete)
+API_34=  mpd.range(map)           physical range of the data type → lo, hi
+API_35=  mpd.read(map [, 'ori' | 'v:ID'])   grid g[r][c] + g.x (columns), g.y (rows); 'ori' = original
+API_36=  mpd.changed([version])   maps changed vs the original [{address,name,cells,of,maxPct,category}]
+API_37=  mpd.changed_cells(map|'*', limit [, version])   changed cells [{address,r,c,ori,cur,pct}]
+API_38=
+API_39=── WRITING (requires a license; only counted in Simulation) — result: true, number of cells  |  false, error ──
+API_40=  mpd.scale(map, %)               every cell × (1 + %/100)  (range −50…+50)
+API_41=  mpd.scale_ori(map, %)           cell = ORIGINAL × (1 + %/100) — no accumulation when run again
+API_42=  mpd.add_ori(map, d)             cell = ORIGINAL + d (e.g. ignition in degrees)
+API_43=  mpd.clamp(map, min, max)        clamp to [min, max] (min ≤ max)
+API_44=  mpd.set_cell(map, r, c, v)      one cell
+API_45=  mpd.set_region(map, r0, c0, r1, c1, v)    block = v;   mpd.add_region(…, dv) block + dv  (range within the map)
+API_46=  mpd.write(map, g [, r0, c0])    write a grid (e.g. a modified copy from read) in one call
+API_47=  mpd.write_from_ori(map, g, current, original)   write + number of overwritten earlier changes
+API_48=  mpd.restore(map)                restore the map original
+API_49=
+API_50=── HISTORY / NOTES / SNAPSHOTS / VALIDATION ──────────────────────────────
+API_51=  mpd.history([map][, limit][, source])  history entries of the current version (newest first): id, name, source
+API_52=                           (manual|mcp|lua|unknown), kind (edit|undo|redo|snap), changes, desc, op, canUndo
+API_53=  mpd.history_entry(id)    entry with cells {r, c, address, before, after} (r/c from 1)
+API_54=  mpd.notes([map][, phrase][, limit])  notes {id, address, name, r, c, text, source, orphan} (default limit 200)
+API_55=  mpd.note(map, r, c, text)       WRITE: cell note (r = c = nil → whole map) → true, id
+API_56=  mpd.note_del(id)                WRITE: delete a note added by a script/agent
+API_57=  mpd.snapshot(name [, desc])     WRITE: snapshot = copy of the current version as a new version (current unchanged) → id
+API_58=  mpd.axes_changed()       maps with a changed axis [{address, name, axis, maxPct}]
+API_59=  mpd.validate(options)    tune validation → list of findings {level, code, address, name, r, c, msg}
+API_60=  mpd.consistency(fuel)    Stage consistency rules (diesel/benzyna) → [{level, msg}]
+API_61=  mpd.emit(table)          structured result (MCP: the data field)
+API_62=  Undoing writes: the “↶ Undo last run” panel button or MCP history_undo (not from a script).
+API_63=
+API_64=── HELPERS ────────────────────────────────────────────────────────────────
+API_65=  mpd.log(...) / print(...)       a line in the output;   mpd.log_protective(list), mpd.log_veto(list)
+API_65A=  mpd.tr('text %d', n)          message in the application language (file lua\user_messages\<language>.lang); no translation = text from the code
+API_65B=  mpd.trw('done %d', 'would do %d', n)   like mpd.tr, the second text in Simulation
+API_66=  mpd.copy_grid(g)  mpd.grid_minmax(g)  mpd.pct(o, n)  mpd.mask_changed(o, n)
+API_67=  mpd.interp1(xs, ys, x)  mpd.bilinear(g, xs, ys, x, y)  mpd.resample(g, ax, ay, bx, by)
+API_68=  mpd.target_list(P)              list of addresses from P.mapa or P.kategoria
+API_69=
+API_70=Limits: 10 s of Lua work, 120 s in total, 64 MB of memory. An aborted script (limit, Stop, application closing)
+API_71=has its writes ROLLED BACK. The checksum and ready-made solutions are out of reach of scripts.
+
+# ── Komunikaty skryptów wbudowanych: mpd.tr('…') / mpd.trw('…', '…') — klucz liczony z tekstu (prefiks SCR) ──
+SCR_MIGAWKA_PRZED_STAGE_1_WERSJA_S_649C=Snapshot “before Stage 1” = version #%s
+SCR_ZAPISALOBY_MIGAWKE_PRZED_STAGE_1_SYMULAC_DDBD=Would save the snapshot “before Stage 1” (simulation).
+SCR_UWAGA_NADPISANO_D_KOMOREK_ZMIENIONYCH_WC_BEFF=Note: overwrote %d cells changed earlier (manually or by another script/another %%) — values calculated from the original.
+SCR_UWAGA_NADPISALOBY_D_KOMOREK_ZMIENIONYCH_W_3024=Note: would overwrite %d cells changed earlier (manually or by another script/another %%) — values calculated from the original.
+SCR_STAGE_1_USTAWIONO_D_MAP_ORYGINAL_PO_NAZW_0325=Stage 1: set %d maps (original + %%; by name %d), skipped %d, protective maps %d, non-performance %d.
+SCR_STAGE_1_USTAWILOBY_SYMULACJA_D_MAP_ORYGI_7F4D=Stage 1: would set (simulation) %d maps (original + %%; by name %d), skipped %d, protective maps %d, non-performance %d.
+SCR_UWAGA_NADPISANO_D_KOMOREK_ZMIENIONYCH_WC_77EF=Note: overwrote %d cells changed earlier — values calculated from the original.
+SCR_UWAGA_NADPISALOBY_D_KOMOREK_ZMIENIONYCH_W_EE27=Note: would overwrite %d cells changed earlier — values calculated from the original.
+SCR_STAGE_1_DEMO_S_USTAWIONO_D_Z_D_CELOW_NA_O_6D81=Stage 1 (demo, %s): set %d of %d targets to original +%g%% (skipped %d)
+SCR_STAGE_1_DEMO_S_USTAWILOBY_SYMULACJA_D_Z_D_1210=Stage 1 (demo, %s): would set (simulation) %d of %d targets to original +%g%% (skipped %d)
+SCR_WYGLADZONO_S_S_EC30=Smoothed @%s%s
+SCR_WYGLADZILOBY_SYMULACJA_S_S_EA2E=Would smooth (simulation) @%s%s
+SCR_PRZYWROCONO_ORYGINAL_D_Z_D_MAP_POMINIETO_C041=Original restored: %d of %d maps (skipped %d)
+SCR_PRZYWROCILOBY_SYMULACJA_ORYGINAL_D_Z_D_M_CCF0=Would restore (simulation) the original: %d of %d maps (skipped %d)
+SCR_PRZYCIETO_D_Z_D_MAP_KATEGORII_S_POMINIET_A78E=Clamped %d of %d maps of category %s (skipped %d)
+SCR_PRZYCIELOBY_SYMULACJA_D_Z_D_MAP_KATEGORI_89BB=Would clamp (simulation) %d of %d maps of category %s (skipped %d)
+SCR_WYGLADZONO_D_MAP_POMINIETO_D_D968=Smoothed %d maps, skipped %d.
+SCR_WYGLADZILOBY_SYMULACJA_D_MAP_POMINIETO_D_6C26=Would smooth (simulation) %d maps, skipped %d.
+SCR_ZINTERPOLOWANO_BLOK_S_S_4549=Interpolated block @%s%s
+SCR_ZINTERPOLOWALOBY_SYMULACJA_BLOK_S_S_333E=Would interpolate (simulation) block @%s%s
+SCR_SKOPIOWANO_S_S_S_5ABB=Copied %s -> %s%s
+SCR_SKOPIOWALOBY_SYMULACJA_S_S_S_D9C1=Would copy (simulation) %s -> %s%s
+SCR_ZSYNCHRONIZOWANO_D_KOPII_POMINIETO_D_1AA5=Synchronized %d copies, skipped %d.
+SCR_ZSYNCHRONIZOWALOBY_SYMULACJA_D_KOPII_POM_233C=Would synchronize (simulation) %d copies, skipped %d.
+SCR_PRZESKALOWANO_D_MAP_OD_ORYGINALU_POMINIE_A838=Scaled %d maps (from the original), skipped %d.
+SCR_PRZESKALOWALOBY_SYMULACJA_D_MAP_OD_ORYGI_BA54=Would scale (simulation) %d maps (from the original), skipped %d.
+SCR_PRZYCIETO_D_MAP_D_KOMOREK_POMINIETO_D_6877=Clamped %d maps (%d cells), skipped %d.
+SCR_PRZYCIELOBY_SYMULACJA_D_MAP_D_KOMOREK_PO_D41F=Would clamp (simulation) %d maps (%d cells), skipped %d.
+SCR_POPRAWIONO_D_MAP_POMINIETO_D_4813=Fixed %d maps, skipped %d.
+SCR_POPRAWILOBY_SYMULACJA_D_MAP_POMINIETO_D_7953=Would fix (simulation) %d maps, skipped %d.
+SCR_PRZYWROCONO_WARTOSCI_SERYJNE_W_D_MAPACH_P_BF6F=Stock values restored in %d maps, skipped %d.
+SCR_PRZYWROCILOBY_SYMULACJA_WARTOSCI_SERYJNE_AA1C=Would restore (simulation) stock values in %d maps, skipped %d.
+SCR_ZAOKRAGLONO_D_MAP_POMINIETO_D_6C50=Rounded %d maps, skipped %d.
+SCR_ZAOKRAGLILOBY_SYMULACJA_D_MAP_POMINIETO_D_3144=Would round (simulation) %d maps, skipped %d.
+SCR_STAGE_1_BENZYNA_USTAWIONO_D_MAP_ORYGINAL_0D5D=Stage 1 petrol: set %d maps (original + %%; by name %d), skipped %d, protective maps %d, non-performance %d.
+SCR_STAGE_1_BENZYNA_USTAWILOBY_SYMULACJA_D_M_FED7=Stage 1 petrol: would set (simulation) %d maps (original + %%; by name %d), skipped %d, protective maps %d, non-performance %d.
+SCR_DODANO_D_NOTATEK_WALIDACJI_ZASTAPIONO_D_P_404E=Added %d validation notes (replaced %d, skipped %d; findings in total %d).
+SCR_DODALOBY_SYMULACJA_D_NOTATEK_WALIDACJI_Z_CC59=Would add (simulation) %d validation notes (would replace %d, skipped %d; findings in total %d).
+SCR_NIE_ZNALEZIONO_MAPY_3F20=map not found
+SCR_BENZYNA_11C5=petrol
+SCR_DIESEL_3648=diesel
+SCR_KATEGORIA_S_A972=category %s
+SCR_JEDNOSTKA_S_39EB=unit %s
+SCR_BRAK_9C1D=none
+SCR_NAZWA_NADANA_AUTOMATYCZNIE_UZYJ_PO_NAZWI_4638=automatically assigned name — use po_nazwie=1
+SCR_STALE_WARTOSCI_1305=constant values
+SCR_PROJEKT_NIE_MA_ZADNYCH_MAP_URUCHOM_DETEK_D00D=The project has no maps — run map detection (Maps tab / Files → Detection), then run the script again.
+SCR_NIE_ZNALEZIONO_MAP_STAGE_1_ANI_PO_KATEGO_B73E=No Stage 1 maps found by category or by name (maps in the project: %d).
+SCR_PODPOWIEDZ_URUCHOM_DETEKCJE_MAP_ALBO_NAD_82DA=Hint: run map detection or assign categories to maps (Maps tab → Properties → Category, e.g. TORQUE_LIMITER, BOOST_TARGET, LOAD_TARGET). The “Maps without a category + suggestions” report helps.
+SCR_PARAMETR_S_S_NIE_JEST_LICZBA_A90C=parameter “%s”: “%s” is not a number
+SCR_PARAMETR_S_G_POZA_DOZWOLONYM_ZAKRESEM_G_G_BF1A=parameter “%s” = %g outside the allowed range %g … %g
+SCR_POMINIETO_D_MAP_NIE_WYDAJNOSCIOWYCH_S_S_3AB2=Skipped %d non-performance maps: %s%s
+SCR_POMINIETO_D_MAP_OCHRONNYCH_S_S_78F1=Skipped %d protective maps: %s%s
+SCR_CEL_OBCIAZENIA_W_GORE_A_LIMIT_MOMENTU_NI_A48B=load target raised, but the torque limiter is not
+SCR_ZADANE_DOLADOWANIE_W_GORE_A_LIMIT_WASTEG_0B21=boost target raised, but the boost limit/wastegate is not
+SCR_DODATNI_PRZYROST_WYPRZEDZENIA_W_D_KOMORK_D87B=ignition advance increased in %d cells (knock risk)
+SCR_ZUBOZENIE_MIESZANKI_WZROST_LAMBDY_W_D_KO_B720=leaner mixture (lambda increased) in %d cells
+SCR_OBCIAZENIE_10_A_WTRYSK_BEZ_ZMIAN_6DA9=load +>10%, but injection unchanged
+SCR_MOMENT_PODNIESIONY_A_DAWKA_DYM_BEZ_ZMIAN_4282=torque raised, but injection quantity/smoke limiter unchanged
+SCR_DAWKA_DYM_W_GORE_A_ZADANE_DOLADOWANIE_BE_23E1=injection quantity/smoke raised, but boost target unchanged (smoke risk)
+SCR_ZADANE_DOLADOWANIE_W_GORE_A_LIMIT_NIE_LI_52A2=boost target raised, but the boost limit is not (limp mode)
+SCR_CISNIENIE_RAIL_W_GORE_A_LIMIT_RAIL_NIE_DB0A=rail pressure raised, but the rail pressure limit is not
+SCR_DAWKA_ROSNIE_ZNACZNIE_SZYBCIEJ_NIZ_MOMEN_2BCB=injection quantity rises much faster than torque
+SCR_MOMENT_ZMIENIONY_A_PRZELICZNIK_DAWKA_MOM_5535=torque changed, but the IQ->torque conversion map is not (usually OK)
+SCR_D_KOMOREK_NA_GRANICY_TYPU_DANYCH_G_G_PRZ_DD11=%d cells at the data type limit (%g … %g) — overflow/saturation; not in the original
+SCR_MAPA_WYZEROWANA_W_ORYGINALE_WARTOSCI_ROZ_A61E=map zeroed (non-zero values in the original)
+SCR_MAPA_SPLASZCZONA_DO_STALEJ_G_W_ORYGINALE_CFBD=map flattened to the constant %g (original %g … %g)
+SCR_D_NOWYCH_SZPILEK_ODSTAWANIE_OD_SASIADOW_G_99BD=%d new spikes (deviation from neighbours > %g%%)
+SCR_MAKS_SKOK_MIEDZY_SASIEDNIMI_KOMORKAMI_G_W_98AF=max. step between neighbouring cells %g (original %g)
+SCR_MAPA_PRZESTALA_BYC_MONOTONICZNA_9B5C=the map is no longer monotonic
+SCR_DUZA_ZMIANA_MAKS_1F_WZGLEDEM_ORYGINALU_P_F3E4=large change: max. %.1f%% vs the original (threshold %g%%)
+SCR_ZMIENIONA_MAPA_OCHRONNA_S_A172=protective map changed (%s)
+SCR_ZMIENIONA_MAPA_KATEGORII_S_POZA_ZAKRESEM_A352=changed map of category %s — outside the scope of automation
+SCR_ZAPAS_DO_SUFITU_TYPU_2F_G_2710=headroom to the type ceiling %.2f%% (< %g%%)
+SCR_KOPIA_MAPY_S_TA_SAMA_KATEGORIA_WYMIAR_TY_1180=map copy @%s (same category/size/type) was not changed
+SCR_KOPIA_S_ZMIENIONA_INACZEJ_1F_VS_1F_5015=copy @%s changed differently (%+.1f%% vs %+.1f%%)
+SCR_ZMIENIONA_OS_S_MAKS_1F_MAPY_ZE_WSPOLNA_O_62F2=axis %s changed (max. %.1f%%) — maps sharing the axis change their meaning
+SCR_D_BAJTOW_ZMIENIONYCH_POZA_DEFINICJAMI_MA_80B1=%d bytes changed outside map definitions — not evaluated
+SCR_BRAK_OTWARTEGO_PROJEKTU_A09F=No project is open.
+SCR_PROJEKT_S_7533=Project: %s
+SCR_ECU_S_MARKA_S_PALIWO_S_6261=ECU: %s   brand: %s   fuel: %s
+SCR_MAP_W_AKTYWNYM_PLIKU_D_6E3E=Maps in the active file: %d
+SCR_KATEGORIE_85DC=Categories:
+SCR_ZMIENIONE_MAPY_W_TEJ_WERSJI_D_3920=Maps changed in this version: %d
+SCR_8S_32S_4D_4D_KOM_MAKS_1F_226C=  @%-8s %-32s %4d/%-4d cells  max. %+.1f%%
+SCR_I_D_KOLEJNYCH_PELNA_LISTA_RAPORT_ZMIAN_B1CE=  … and %d more (full list: Change report)
+SCR_BRAK_ZMIAN_WZGLEDEM_ORYGINALU_6B73=No changes compared to the original.
+SCR_ZMIENIONE_MAPY_D_D277=Changed maps: %d
+SCR_D_D_KOM_MIN_G_G_MAX_G_G_MAKS_ZMIANA_1F_CC7E=    %d/%d cells   min %g → %g   max %g → %g   max. change %+.1f%%
+SCR_BRAK_MAP_Z_KATEGORIAMI_CELOW_PRZYPISZ_KA_187A=No maps with target categories — assign categories or run detection.
+SCR_CELE_STAGE_S_D_MAP_1B70=Stage %s targets: %d maps
+SCR_8S_30S_2DX_2D_MIN_8G_MAX_8G_SR_4G_5DC2=  @%-8s %-30s %2dx%-2d  min %-8g max %-8g avg %.4g
+SCR_BRAK_ZMIAN_DO_SPRAWDZENIA_ABA3=No changes to check.
+SCR_NOWE_SZPILKI_WIERSZ_KOLUMNA_S_9AA5=    new spikes (row:column): %s
+SCR_MAPA_PRZESTALA_BYC_MONOTONICZNA_2BB4=    the map is no longer monotonic
+SCR_SPRAWDZONO_D_ZMIENIONYCH_MAP_PODEJRZANYC_3091=Checked %d changed maps — suspicious: %d
+SCR_S_D_MAP_579E=“%s”: %d maps
+SCR_PODAJ_PARAMETR_MAPA_ADRES_C3F5=Set the mapa parameter (address).
+SCR_NIE_ZNALEZIONO_MAPY_S_B295=Map %s not found
+SCR_ORYGINAL_4647=ORIGINAL
+SCR_BIEZACA_A409=CURRENT
+SCR_ROZNICA_635D=DIFFERENCE %
+SCR_POKAZANO_D_Z_D_KOLUMN_6452=(showing %d of %d columns)
+SCR_PRZED_STAGE_1_F913=before Stage 1
+SCR_MIGAWKA_ZAPISANA_PRZEZ_SKRYPT_STAGE_1_DI_DF6A=snapshot saved by the Stage 1 diesel script
+SCR_MIGAWKA_NIE_ZAPISANA_S_86F4=Snapshot not saved: %s
+SCR_CISNIENIE_RAIL_OGRANICZONE_DO_5_BEZPIECZ_98C4=Rail pressure limited to +5% (safe template limit).
+SCR_G_OD_ORYGINALU_8S_S_S_S_4BD3=  %+g%% vs original  @%-8s %s%s%s
+SCR_ROZPOZNANO_PO_NAZWIE_0BB6=  (recognized by name)
+SCR_BEZ_ZMIAN_D31E=  (unchanged)
+SCR_POMINIETO_S_S_87A1=  skipped @%s: %s
+SCR_PO_NAZWIE_D712=  (by name)
+SCR_KATEGORIA_WYLACZONA_Z_AUTOMATYZACJI_0B8F=Category excluded from automation.
+SCR_BEZ_ZMIAN_C8B8= (unchanged)
+SCR_BLAD_S_D26B=Error: %s
+SCR_PODAJ_PARAMETR_MAPA_ALBO_KATEGORIA_FC83=Set the mapa or kategoria parameter.
+SCR_PODAJ_MIN_I_LUB_MAX_AEEF=Set min and/or max.
+SCR_MIN_G_WIEKSZE_NIZ_MAX_G_POPRAW_PARAMETRY_4F02=min (%g) greater than max (%g) — fix the parameters
+SCR_BRAK_MAP_W_KATEGORII_S_C92D=No maps in category %s
+SCR_CHECKLISTA_STROJENIA_PALIWO_S_6761=Tuning checklist — fuel: %s
+SCR_S_22S_MAP_3D_ZMIENIONE_3D_9C37=  [%s] %-22s maps:%3d  changed:%3d
+SCR_BRAK_8097=MISSING
+SCR_BRAKUJE_D_KATEGORII_URUCHOM_DETEKCJE_ALB_7CC9=%d categories are missing — run detection or assign categories manually.
+SCR_BRAK_ZMIENIONYCH_KOMOREK_5985=No changed cells.
+SCR_Z_ZERA_408F=from zero
+SCR_LISTA_OBCIETA_DO_D_KOMOREK_0C9C=(list truncated to %d cells)
+SCR_BRAK_ZMIAN_DAE0=No changes.
+SCR_ROZKLAD_ZMIAN_D_KOMOREK_8073=Distribution of changes (%d cells):
+SCR_NAJWIEKSZE_ZMIANY_09CF=Largest changes:
+SCR_SREDNIA_ZMIANA_PER_KATEGORIA_6CF0=Average change per category:
+SCR_22S_1F_D_KOM_AAD6=  %-22s %+.1f%% (%d cells)
+SCR_PODAJ_PARAMETR_MAPA_3B37=Set the mapa parameter.
+SCR_S_BRAK_CD92=  %s: none
+SCR_S_S_N_D_G_G_KROK_G_G_S_B7EC=  %s [%s] n=%d  %g..%g  step %g..%g  %s
+SCR_MONOTONICZNA_479C=monotonic
+SCR_NIEMONOTONICZNA_989D=NOT monotonic
+SCR_MAPY_W_POBLIZU_Z_TA_SAMA_OSIA_DC38=Nearby maps with the same axis:
+SCR_BRAK_173A=  (none)
+SCR_S_ZMIENIONE_D_NIEZMIENIONE_D_9B52=[%s]  changed: %d  unchanged: %d
+SCR_ZM_8S_S_1F_11A9=   ch  @%-8s %s (%+.1f%%)
+SCR_NIE_ZNALEZIONO_NIESPOJNYCH_KOPII_B02A=No inconsistent copies found.
+SCR_TO_PROJEKT_BENZYNOWY_UZYJ_RAPORTU_DLA_BE_F049=This is a petrol project — use the petrol report.
+SCR_SPOJNOSC_STAGE_DIESEL_ORIENTACYJNIE_B255=Stage consistency (diesel) — indicative:
+SCR_BRAK_OCZYWISTYCH_NIESPOJNOSCI_C1AB=  No obvious inconsistencies.
+SCR_SPOJNOSC_STAGE_BENZYNA_ORIENTACYJNIE_F735=Stage consistency (petrol) — indicative:
+SCR_PROJEKT_MA_MNIEJ_NIZ_2_WERSJE_D70B=The project has fewer than 2 versions.
+SCR_BRAK_WERSJI_DO_POROWNANIA_2E06=No version to compare.
+SCR_POROWNANIE_BIEZACA_S_VS_WERSJA_S_C1D5=Comparison: current (#%s) vs version #%s
+SCR_8S_D_KOM_MAKS_1F_B377=  @%-8s %d cells  max. %+.1f%%
+SCR_BRAK_ROZNIC_FF7E=  No differences.
+SCR_BRAK_MAP_PODAJ_KATEGORIA_ALBO_WPROWADZ_Z_4875=No maps (set kategoria or make changes).
+SCR_8S_TYP_G_G_DANE_G_G_ZAPAS_S_S_5E8C=  @%-8s type[%g..%g] data[%g..%g] headroom %s%s
+SCR_MALY_ZAPAS_5810= <-- low headroom
+SCR_BRAK_PROPOZYCJI_6431=(no suggestion)
+SCR_MAP_BEZ_KATEGORII_D_Z_PROPOZYCJA_D_1E07=Maps without a category: %d  with a suggestion: %d
+SCR_POMINIETO_S_KATEGORIA_WYLACZONA_Z_AUTOMA_83C3=  skipped @%s (category excluded from automation)
+SCR_PODAJ_MAPE_I_NAROZNIKI_BLOKU_C88F=Set the map and the block corners.
+SCR_NIE_ZNALEZIONO_MAPY_5A67=Map not found.
+SCR_PODAJ_W0_K0_W1_K1_FDC8=Set w0, k0, w1, k1.
+SCR_ODWROCONY_ZAKRES_W0_W1_D_D_K0_K1_D_D_POC_8A3D=reversed range: w0..w1 = %d..%d, k0..k1 = %d..%d (start must be ≤ end)
+SCR_ZAKRES_POZA_MAPA_MAPA_MA_D_WIERSZY_D_KOL_DDF0=range outside the map: the map has %d rows × %d columns (given w1=%d, k1=%d)
+SCR_BLOK_ZA_MALY_DO_INTERPOLACJI_POTRZEBA_CO_FB05=Block too small to interpolate (at least 3 rows or columns needed).
+SCR_PODAJ_PARAMETRY_ZRODLO_I_CEL_23E0=Set the zrodlo and cel parameters.
+SCR_KATEGORIA_CELU_WYLACZONA_Z_AUTOMATYZACJI_3028=Target category excluded from automation.
+SCR_NIE_ZNALEZIONO_MAP_4707=Maps not found.
+SCR_UWAGA_ROZNE_JEDNOSTKI_S_VS_S_EE05=Note: different units (%s vs %s).
+SCR_ROZNE_WYMIARY_BEZ_PELNYCH_OSI_ODMOWA_1853=Different sizes without full axes — refused.
+SCR_UWAGA_S_TO_MAPA_OCHRONNA_S_SKALOWANA_NA_W_1E08=  note: @%s is a protective map (%s) — scaled on explicit request (mapa=)
+SCR_X_OD_G_WIEKSZE_NIZ_X_DO_G_935D=x_od (%g) greater than x_do (%g)
+SCR_Y_OD_G_WIEKSZE_NIZ_Y_DO_G_AFBB=y_od (%g) greater than y_do (%g)
+SCR_KROK_MUSI_BYC_0_368F=krok must be > 0.
+SCR_TO_PROJEKT_DIESLA_UZYJ_STAGE_1_DIESEL_AL_E7FF=This is a diesel project — use Stage 1 diesel (or wymus=1).
+SCR_MIGAWKA_ZAPISANA_PRZEZ_SKRYPT_STAGE_1_BE_5708=snapshot saved by the Stage 1 petrol script
+SCR_G_S_OD_ORYGINALU_8S_S_S_S_BF7B=  %+g%s vs original  @%-8s %s%s%s
+SCR_WYPRZEDZENIE_ZAPLONU_I_LAMBDA_BEZ_ZMIAN_P_0603=Ignition advance and lambda unchanged (parameters zaplon/lambda = 0) — set them manually based on logs.
+SCR_WALIDACJA_STROJENIA_SPRAWDZONO_D_MAP_S_D202=Tune validation — checked %d maps%s.
+SCR_POMINIETO_D_PONAD_LIMIT_MAKS_MAP_6AB0= (skipped %d over the maks_map limit)
+SCR_BLEDY_324E=ERRORS
+SCR_OSTRZEZENIA_EFB6=WARNINGS
+SCR_INFORMACJE_B38D=INFO
+SCR_DO_SPRAWDZENIA_AE0D=TO CHECK
+SCR_WERDYKT_S_BLEDY_D_OSTRZEZENIA_D_INFORMAC_629B=Verdict: %s  (errors %d, warnings %d, info %d)
+SCR_WALIDACJA_NIE_OBEJMUJE_SUMY_KONTROLNEJ_P_05B9=Validation does not cover the checksum — fix it in the application.
+SCR_PARAMETR_ZRODLO_ALL_MANUAL_MCP_LUA_4400=parameter “zrodlo”: all|manual|mcp|lua
+SCR_BRAK_WPISOW_HISTORII_DLA_MAPY_S_W_BIEZAC_3336=No history entries for map %s in the current version.
+SCR_BRAK_WPISOW_HISTORII_W_BIEZACEJ_WERSJI_402B=No history entries in the current version.
+SCR_RECZNIE_850D=manual
+SCR_COFNIECIE_8A45=undo
+SCR_PONOWIENIE_935B=redo
+SCR_MIGAWKA_C2B3=snapshot
+SCR_INFORMACJA_A60F=info
+SCR_HISTORIA_MAPY_S_D_WPISOW_OD_NAJNOWSZYCH_B09E=History of map @%s — %d entries (newest first):
+SCR_HISTORIA_PROJEKTU_D_WPISOW_OD_NAJNOWSZYC_FE4F=Project history — %d entries (newest first):
+SCR_COFNIETY_WPISEM_D_3642=undone by entry #%d
+SCR_5D_S_8S_5D_KOM_8S_S_S_S_9700=  #%-5d %s  %-8s %5d cells  @%-8s %s%s%s
+SCR_NAJNOWSZY_WPIS_D_KOMORKI_PRZED_PO_ACFA=Latest entry #%d — cells (before → after):
+SCR_WLASCIWOSC_S_S_S_2109=  property %s: %s → %s
+SCR_I_D_KOLEJNYCH_1E2D=  … and %d more
+SCR_NIEZNANE_SPRZED_WERSJI_Z_HISTORIA_ZRODEL_3097=unknown (from before versions with source history)
+SCR_COFNIECIA_BC89=undos
+SCR_BRAK_WPISOW_HISTORII_W_OKRESIE_G_DNI_BIE_BF2B=No history entries in the last %g days (current version).
+SCR_BRAK_WPISOW_HISTORII_BIEZACA_WERSJA_E587=No history entries (current version).
+SCR_HISTORIA_BIEZACEJ_WERSJI_OSTATNIE_G_DNI_D_8955=Current version history — last %g days: %d entries
+SCR_HISTORIA_BIEZACEJ_WERSJI_D_WPISOW_020A=Current version history: %d entries
+SCR_WG_ZRODLA_5D97=By source:
+SCR_44S_5D_WPISOW_7D_KOMOREK_F8A5=  %-44s %5d entries  %7d cells
+SCR_WG_MAPY_NAJWIECEJ_KOMOREK_CFC9=By map (most cells):
+SCR_48S_4D_WPISOW_6D_KOMOREK_353A=  %-48s %4d entries  %6d cells
+SCR_I_D_KOLEJNYCH_MAP_DBB7=  … and %d more maps
+SCR_OPERACJE_COFNIETE_D_WPISOW_WPISOW_COFNIE_7D41=Undone operations: %d entries (undo entries: %d)
+SCR_D_S_S_S_COFNIETY_WPISEM_D_4E6A=  #%d %s @%s %s — undone by entry #%d
+SCR_NOTATKI_PROJEKTU_0ED4=Project notes:
+SCR_CALA_MAPA_0E74= (whole map)
+SCR_MAPY_BRAK_W_AKTYWNYM_PLIKU_MAP_9F7B=  [map missing in the active map file]
+SCR_PROJEKT_NIE_MA_NOTATEK_0015=The project has no notes.
+SCR_BRAK_NOTATEK_Z_FRAZA_S_4428=No notes containing “%s”.
+SCR_RAZEM_D_NOTATEK_OSIEROCONYCH_D_5CA6=Total: %d notes (orphaned: %d)
+SCR_PARAMETR_POZIOM_BLAD_OSTRZEZENIE_INFO_1819=parameter “poziom”: blad|ostrzezenie|info
+SCR_MIGAWKA_B173=Snapshot
+SCR_NIE_ZAPISANO_MIGAWKI_S_4186=Snapshot not saved: %s
+SCR_ZAPISALOBY_MIGAWKE_S_SYMULACJA_NIC_NIE_Z_69F0=Would save the snapshot “%s” (simulation — nothing saved).
+SCR_ZAPISANO_MIGAWKE_S_JAKO_WERSJE_D_BIEZACA_2293=Snapshot “%s” saved as version #%d (current version unchanged).
+SCR_PRZYWROCENIE_WARTOSCI_MAP_MCP_SNAPSHOT_R_BD86=Restoring map values: MCP snapshot_restore (version=%d) or in the application: Files → Versions.
+SCR_ZMIENIONO_D_MAP_POMINIETO_D_0846=Changed %d maps, skipped %d.
+SCR_ZMIENILOBY_SYMULACJA_D_MAP_POMINIETO_D_B80F=Would change (simulation) %d maps, skipped %d.
+SCR_RAZEM_D_MAP_954E=Total: %d maps
+
+# ── Silnik Lua: limity, przerwania, biblioteka skryptów (prefiks LUA) ──
+LUA_BRAK_MOSTU_AA29=no bridge to the application
+LUA_ZLA_ODPOWIEDZ_APLIKACJI_4FD5=invalid response from the application
+LUA_PRZERWANO_PRZYCISKIEM_STOP_886C=stopped with the Stop button
+LUA_TRYB_TYLKO_ODCZYT_ZAPIS_NIEDOSTEPNY_E9B4=read-only mode (writing not available)
+LUA_APLIKACJA_ZAMKNIETA_PRZEZ_UZYTKOWNIKA_SK_D3A0=application closed by the user — script aborted, changes rolled back
+LUA_PROJEKT_ZMIENIONY_W_TRAKCIE_SKRYPTU_PRZE_D133=project changed while the script was running — aborted (writing to another project rejected)
+LUA_BLAD_6CF0=error
+LUA_ZA_DUZO_WYJSCIA_LIMIT_512_KB_B745=too much output (limit 512 KB)
+LUA_PUSTA_SIATKA_B376=empty grid
+LUA_WRITE_WIERSZ_D_NIE_JEST_TABLICA_A9F9=write: row %d is not a table
+LUA_WRITE_WIERSZE_MAJA_ROZNA_DLUGOSC_C037=write: rows have different lengths
+LUA_WRITE_D_D_NIE_JEST_LICZBA_F73D=write: [%d][%d] is not a number
+LUA_MPD_EMIT_ZA_DUZA_ALBO_ZA_GLEBOKA_TABELA_L_5A74=mpd.emit: table too large or too deep (limit 256 KB, depth 8)
+LUA_MPD_EMIT_PRZEKROCZONO_LIMIT_256_KB_WYNIK_C874=mpd.emit: the 256 KB result limit was exceeded
+LUA_PRZEKROCZONO_CALKOWITY_LIMIT_CZASU_SKRYP_0070=total script time limit exceeded (120 s)
+LUA_PRZEKROCZONO_LIMIT_CZASU_SKRYPTU_10_S_PR_AA28=script time limit exceeded (10 s of Lua work)
+LUA_PRZEKROCZONO_LIMIT_INSTRUKCJI_SKRYPTU_7EF0=script instruction limit exceeded
+LUA_PRZEKROCZONO_LIMIT_PAMIECI_SKRYPTU_64_MB_1A46=script memory limit exceeded (64 MB)
+LUA_BRAK_STANU_LUA_BBAA=no Lua state
+LUA_BLAD_SKLADNI_2716=syntax error
+LUA_UWAGA_NIE_UDALO_SIE_WYCOFAC_ZAPISOW_7966= — WARNING: failed to roll back the writes: 
+LUA_ZAPISY_TEGO_URUCHOMIENIA_WYCOFANE_POMINI_C95F= — writes of this run ROLLED BACK; skipped %lld cells changed meanwhile by others (they stay)
+LUA_ZAPISY_TEGO_URUCHOMIENIA_WYCOFANE_PROJEK_71E1= — writes of this run ROLLED BACK (project as before the run)
+LUA_APLIKACJA_ZAMKNIETA_PRZEZ_UZYTKOWNIKA_ZM_5C9D=application closed by the user — script changes ROLLED BACK
+LUA_BRAK_DECYZJI_UZYTKOWNIKA_PYTANIE_PRZY_ZA_FBF5=no user decision (question when closing the application) — check the project state
+LUA_ZLA_NAZWA_DOZWOLONE_A_Z_A_Z_0_9_MAKS_48_67CB=invalid name: allowed A-Z a-z 0-9 _ - (max 48)
+LUA_SKRYPT_WBUDOWANY_JEST_TYLKO_DO_ODCZYTU_Z_15C1=a built-in script is read-only — save a copy under a new name
+LUA_PUSTY_SKRYPT_E50A=empty script
+LUA_SKRYPT_ZA_DUZY_MAKS_64_KB_7C86=script too large (max 64 KB)
+LUA_NIE_MA_TAKIEGO_SKRYPTU_5F64=no such script
+LUA_SKRYPT_JUZ_ISTNIEJE_5BBF=the script already exists
+LUA_BLAD_SKLADNI_NIE_ZAPISANO_866E=syntax error — not saved: 
+LUA_ZAPIS_PLIKU_NIE_POWIODL_SIE_6374=writing the file failed
+LUA_ZLA_NAZWA_SKRYPTU_D467=invalid script name
+LUA_SKRYPT_WBUDOWANY_NIE_MOZE_BYC_USUNIETY_9C65=a built-in script cannot be deleted
+LUA_NIE_UDALO_SIE_USUNAC_PLIKU_16E4=failed to delete the file
+LUA_BRAK_KANALU_DO_APLIKACJI_C2F6=no channel to the application
+LUA_BRAK_ODPOWIEDZI_APLIKACJI_1F33=no response from the application
+LUA_TRYB_TYLKO_ODCZYT_BRAK_LICENCJI_LUA_ZAPI_6DBB=Read-only mode: no Lua license — saving scripts is disabled. Activate or order a license with the “License — activate / order” button (or Add-ons → Lua → License).
+LUA_NIEZNANE_POLECENIE_B683=unknown command
+
+# ── Aplikacja: most danych, akcje, licencje, uruchamianie modułów — komunikaty dla Lua i MCP (prefiks DB) ──
+DB_ZLA_WERSJA_19C9=invalid version
+DB_NIEZNANA_WERSJA_PROJEKTU_A58A=unknown project version
+DB_BRAK_OTWARTEGO_PROJEKTU_9152=no project is open
+DB_APLIKACJA_ZAJETA_KOPIA_PROJEKTU_NIE_POWI_25BB=application busy — copying the project failed (timeout)
+DB_NIE_ZNALEZIONO_PROJEKTU_DLA_SCIEZKI_2CD0=no project found for the path
+DB_PLIK_PRJ_ZA_DUZY_LIMIT_64_MB_2823=.prj file too large (limit 64 MB)
+DB_NIE_UDALO_SIE_WCZYTAC_PROJEKTU_399E=failed to load the project
+DB_ZLY_ZAKRES_PRJ_BRAK_SEPARATORA_C4FF=invalid @prj scope (missing separator)
+DB_ZAPIS_NIEDOSTEPNY_DLA_PROJEKTU_Z_DYSKU_T_6108=writing is not available for a project read from disk (read-only)
+DB_NIEZNANA_SYMULACJA_DRY_C729=unknown dry simulation
+DB_NIEZNANY_KOD_KATEGORII_365E=unknown category code
+DB_BRAK_MAP_EB91=no maps
+DB_BRAK_MAPY_POD_ADRESEM_F9C7=no map at this address
+DB_ZLY_INDEKS_0FCA=invalid index
+DB_NIE_ZNALEZIONO_MAPY_3F20=map not found
+DB_ZLY_WZORZEC_HEX_9096=invalid HEX pattern
+DB_NIEDOSTEPNE_DLA_PROJEKTU_Z_DYSKU_E65B=not available for a project read from disk
+DB_BEZ_KATEGORII_65B6=(no category)
+DB_PODAJ_LENGTH_0_47AA=give length>0
+DB_ADRES_POZA_BIN_2009=address outside the BIN
+DB_ECU_NIEROZPOZNANE_DETEKCJA_MOZLIWA_ALE_B_F238=ECU not recognized — detection possible, but without the family filter
+DB_UKLAD_WSPIERANY_PRZEZ_HEURYSTYKE_9480=layout supported by the heuristics
+DB_UKLAD_BEZ_NAGLOWKOW_SIEMENS_CONTINENTAL_L_DDEC=layout without headers (Siemens/Continental) — the Learning tab works better
+DB_BRAK_ADRESOW_MAP_DD6B=no map addresses
+DB_ZA_DUZO_MAP_MAX_2000_3F2F=too many maps (max 2000)
+DB_PACZKA_ZA_DUZA_MAX_16_MB_EAE3=pack too large (max 16 MB)
+DB_TEN_SAM_PROJEKT_I_WERSJA_8650=same project and version
+DB_ROZNY_ROZMIAR_BIN_ADRESY_MAP_NIE_ODPOWIA_E606=different BIN size — map addresses do not match
+DB_ROZNE_SW_7D53=different SW
+DB_BRAK_MAP_W_PROJEKCIE_A_D7DD=no maps in project A
+DB_NIEZNANE_ZAPYTANIE_0480=unknown query
+DB_APLIKACJA_JEST_ZAMYKANA_7865=the application is closing
+DB_APLIKACJA_ZAJETA_ODCZYT_PRZEKROCZYL_30_S_5EB6=application busy — the read exceeded 30 s (try again)
+DB_BRAK_ODPOWIEDZI_APLIKACJI_1F33=no response from the application
+DB_PROJEKT_ZMIENIONY_W_TRAKCIE_SKRYPTU_ZAPI_92E6=project changed while the script was running — write rejected
+DB_BRAK_DZIENNIKA_WYCOFANIA_D992=no rollback journal
+DB_PROJEKT_LUB_WERSJA_ZMIENIONE_W_TRAKCIE_N_1D5F=project or version changed in the meantime — not rolled back
+DB_PERCENT_WYMAGANA_LICZBA_NP_5_ALBO_3_6190=percent: a number is required (e.g. 5 or -3)
+DB_PERCENT_POZA_ZAKRESEM_50_50_JEDNORAZOWA_Z_203C=percent out of range -50..+50 (single change; a larger one needs several deliberate steps)
+DB_MIN_MAX_WYMAGANE_LICZBY_9A66=min/max: numbers are required
+DB_MIN_WIEKSZE_NIZ_MAX_POPRAW_ZAKRES_NIC_NI_7DFB=min greater than max — fix the range (nothing was written)
+DB_UZYCIE_MAP_R0_C0_R1_C1_SET_DELTA_WARTOSC_CFFB=usage: <map> <r0> <c0> <r1> <c1> <set|delta> <value> (numbers)
+DB_MODE_SET_ALBO_DELTA_CF3B=mode: set or delta
+DB_ODWROCONY_ZAKRES_R0_R1_I_C0_C1_INDEKSY_O_54A4=reversed range: r0<=r1 and c0<=c1 (0-based indexes)
+DB_ZAKRES_POZA_MAPA_MAPA_MA_D_WIERSZY_X_D_K_DC42=range outside the map: the map has %d rows x %d columns (indexes 0..%d / 0..%d)
+DB_NIE_MOZNA_OTWORZYC_PLIKU_DAWCY_8BB1=cannot open the donor file
+DB_PLIK_DAWCY_MA_INNY_ROZMIAR_LLU_B_NIZ_PRO_8602=the donor file has a different size (%llu B) than the project (%llu B) — probably a different ECU; if you are sure, use force=true
+DB_BRAK_WARTOSCI_DA1E=no values
+DB_BLOK_POZA_ZAKRESEM_MAPY_D76E=block outside the map range
+DB_ZA_MALO_WARTOSCI_E81D=not enough values
+DB_BRAK_GLOWNEGO_OKNA_A228=no main window
+DB_BRAK_WYNIKU_AKCJI_6F6C=no action result
+DB_APLIKACJA_ZAJETA_BRAK_ODPOWIEDZI_120_S_A_9FF2=application busy (no response for 120 s) — the action may still be executed later; check the map before retrying
+DB_BRAK_AKTYWNEJ_WERSJI_PROJEKTU_DDB0=no active project version
+DB_UZYCIE_ADRES_INDEKS_ROW_COL_WARTOSC_FD2F=usage: <address|index> <row> <col> <value>
+DB_BRAK_MAP_W_PROJEKCIE_2510=no maps in the project
+DB_NIE_ZNALEZIONO_MAPY_ADRES_INDEKS_40BA=map not found (address/index)
+DB_KOMORKA_POZA_ZAKRESEM_MAPY_7450=cell outside the map range
+DB_ZLA_WARTOSC_3F2B=invalid value
+DB_WARTOSC_POZA_ZAKRESEM_TYPU_DANYCH_8DC5=value outside the data type range
+DB_BEZ_ZMIAN_WARTOSC_JUZ_TAKA_SAMA_0692=no change (value already the same)
+DB_TRYB_TYLKO_ODCZYT_BRAK_LICENCJI_LUA_S_OD_2528=Read-only mode: no Lua license — %s (reading notes and history works); activate or order a license: the “License — activate / order” button in the Lua panel or Add-ons → Lua → License
+DB_TRYB_TYLKO_ODCZYT_BRAK_LICENCJI_MCP_S_OD_D1F9=Read-only mode: no MCP license — %s (reading notes and history works); activate or order a license: Add-ons → MCP → License (“Order license” button)
+DB_AKTYWNE_POROWNANIE_PROJEKTOW_ZAKONCZ_POR_1E84=project comparison is active — end the comparison in the application
+DB_TRWA_WYKONYWANIE_SKRYPTU_POCZEKAJ_NA_JEG_AD4D=a script is running — wait for it to finish
+DB_LIMIT_POZA_ZAKRESEM_1_1000_C771=limit out of range 1..1000
+DB_SOURCE_ALL_MANUAL_MCP_LUA_B3D4=source: all|manual|mcp|lua
+DB_PODAJ_ID_WPISU_HISTORII_573E=give the history entry id
+DB_LIMIT_POZA_ZAKRESEM_1_20000_433D=limit out of range 1..20000
+DB_NIE_MA_WPISU_HISTORII_O_TYM_ID_9DFE=no history entry with this id
+DB_LIMIT_POZA_ZAKRESEM_1_5000_1946=limit out of range 1..5000
+DB_OFFSET_0_A755=offset >= 0
+DB_HISTORY_REDO_PODAJ_ID_WPISU_D37B=history_redo: give the entry id
+DB_PUSTY_ZNACZNIK_OPERACJI_594E=empty operation tag
+DB_NIE_MA_OPERACJI_O_TYM_ZNACZNIKU_W_HISTOR_1BD2=no operation with this tag in the history
+DB_LAST_MCP_LUA_ANY_C4E8=last: mcp|lua|any
+DB_BRAK_OPERACJI_DO_COFNIECIA_ZRODLO_S_W_BI_81F4=no operation to undo (source %s) in the current version
+DB_ID_LICZBA_CALKOWITA_ALBO_OP_ZNACZNIK_LAS_7F82=id: an integer (or op:<tag> / last:mcp|lua|any)
+DB_TO_JEST_WPIS_COFNIECIA_OPERACJI_U_ABY_PR_06EB=this is the undo entry of operation #%u — to bring the changes back, use history_redo
+DB_OPERACJA_NIE_JEST_COFNIETA_NIE_MA_CZEGO_P_D9EE=the operation is not undone — nothing to redo
+DB_NIE_ZNALEZIONO_WPISOW_OPERACJI_F5FC=no entries of the operation found
+DB_OPERACJA_DOTYCZY_INNEJ_WERSJI_PROJEKTU_U_20ED=the operation belongs to another project version (#%u) — switch the version in the application
+DB_OPERACJA_U_JEST_JUZ_COFNIETA_WPIS_COFNIE_5272=operation #%u is already undone (undo entry #%u)
+DB_OPERACJA_U_NIE_JEST_COFNIETA_C63D=operation #%u is not undone
+DB_OPERACJA_ZMIENIA_TYLKO_WLASCIWOSCI_MAPY_C_3126=the operation changes only map properties — undo them in the application History window
+DB_WPIS_BEZ_ZMIAN_WARTOSCI_NIC_DO_COFNIECIA_5496=entry without value changes (nothing to undo)
+DB_MAPA_WPISU_S_NIE_ISTNIEJE_W_AKTYWNYM_PLI_D531=the entry map (%s) does not exist in the active map file — nothing was written
+DB_NIEPELNE_DANE_WPISU_C298=incomplete entry data
+DB_ZMIENIONA_POZNIEJ_C7E1=changed later
+DB_WSZYSTKIE_KOMORKI_OPERACJI_ZMIENIONO_POZ_5EF8=all cells of the operation were changed later — nothing to do
+DB_WSZYSTKIE_KOMORKI_OPERACJI_ZMIENIONO_POZ_8151=all cells of the operation were changed later — nothing was written
+DB_VERSION_LICZBA_0_ORYGINAL_0C6C=version: a number (0 = original)
+DB_NIE_MA_WERSJI_MIGAWKI_O_TYM_ID_C299=no version/snapshot with this id
+DB_TO_JEST_BIEZACA_WERSJA_NIE_MA_CZEGO_PRZY_CBF0=this is the current version — nothing to restore
+DB_ROZMIAR_BIN_WERSJI_NIEZGODNY_Z_BIEZACYM_N_A72B=the version BIN size differs from the current one — nothing was written
+DB_NIE_ZNALEZIONO_MAPY_S_D266=map %s not found
+DB_BAJTY_POZA_MAPAMI_NIE_SA_PRZYWRACANE_SPR_64E5=bytes outside maps are not restored; check the project and fix the checksum in the application
+DB_WARTOSCI_MAP_SA_JUZ_TAKIE_JAK_W_WERSJI_U_F793=map values are already the same as in version %u — nothing was written
+DB_NAME_1_64_ZNAKI_2DAE=name: 1..64 characters
+DB_LIMIT_50_MIGAWEK_USUN_STARE_W_APLIKACJI_P_CDF5=limit of 50 snapshots — delete old ones in the application (Files → Versions → Delete version)
+DB_ZAPIS_MIGAWEK_WYLACZONY_B56F=saving snapshots is disabled
+DB_TEXT_1_4000_BAJTOW_PUSTY_PO_OBCIECIU_BIA_10E8=text: 1..4000 bytes (empty after trimming whitespace)
+DB_NIE_MA_NOTATKI_O_TYM_ID_E581=no note with this id
+DB_MAP_ADRES_ALBO_INDEKS_MAPY_1068=map: map address or index
+DB_ROW_I_COL_PODAJ_RAZEM_ALBO_OBA_POMIN_NOT_28F9=give row and col together (or omit both = note for the whole map)
+DB_ROW_COL_LICZBY_CALKOWITE_0_B580=row/col: integers >= 0
+DB_KOMORKA_POZA_MAPA_MAPA_MA_D_WIERSZY_X_D_K_EBAD=cell outside the map: the map has %d rows x %d columns (0-based indexes)
+DB_NOTATKA_UZYTKOWNIKA_ZMIEN_JA_W_APLIKACJI_6B51=user note — change it in the application (an agent/script does not overwrite other people's notes)
+DB_DODAWANIE_I_ZMIANA_NOTATEK_WYLACZONE_D729=adding and changing notes is disabled
+DB_LIMIT_5000_NOTATEK_W_PROJEKCIE_E2D3=limit of 5000 notes in the project
+DB_NIE_UDALO_SIE_DODAC_NOTATKI_2A59=failed to add the note
+DB_ID_LICZBA_E24A=id: a number
+DB_NOTATKA_UZYTKOWNIKA_USUN_JA_W_APLIKACJI_0D1A=user note — delete it in the application
+DB_USUWANIE_NOTATEK_WYLACZONE_8591=deleting notes is disabled
+DB_NIEZNANA_AKCJA_9F87=unknown action
+DB_TRYB_TYLKO_ODCZYT_BRAK_LICENCJI_LUA_ZAPI_1243=Read-only mode: no Lua license — writing maps is disabled. Use Simulate to see the effect, or activate or order a license (Add-ons → Lua → License, “Order license” button).
+DB_TRYB_TYLKO_ODCZYT_BRAK_LICENCJI_MCP_ZAPI_D597=Read-only mode: no MCP license — writing maps is disabled. To preview changes use the simulation (lua_dry_run), or activate or order a license (Add-ons → MCP → License, “Order license” button).
+DB_BRAK_PLIKU_MODULU_PAK_F822=Module file (.pak) is missing.
+DB_NIE_UDALO_SIE_ROZPAKOWAC_MODULU_PAK_1781=Failed to unpack the module (.pak).
+DB_PLIK_MODULU_JEST_ZMIENIONY_ALBO_NIE_MA_P_A151=The module file has been changed or is not signed. Download it again: menu → Updates.
+DB_BRAK_MIEJSCA_TEMP_10F0=No space in TEMP.
+DB_NIE_MOZNA_ZAPISAC_MODULU_DO_TEMP_3DC5=Cannot write the module to TEMP.
+DB_NIE_MOZNA_ZAPISAC_EXE_MODULU_EBF0=Cannot write the module exe.
+DB_BLAD_KLUCZA_SESJI_39FE=Session key error.
+DB_NIE_UDALO_SIE_UTWORZYC_POTOKOW_A7CE=Failed to create pipes.
+DB_NIE_UDALO_SIE_URUCHOMIC_PROCESU_MODULU_BA52=Failed to start the module process.
+DB_HANDSHAKE_NIE_POWIODL_SIE_LICENCJA_KLUCZ_52E3=Handshake failed (license/key).
+DB_AKCJA_NIEDOZWOLONA_DLA_MODULU_A8EE=action not allowed for the module
+DB_TRYB_OGRANICZONY_BRAMA_5395=restricted mode (gate)
+DB_DETEKCJA_JUZ_W_TOKU_BA78=detection is already running
+DB_BRAK_OTWARTEGO_PLIKU_A821=no file is open
+DB_BRAK_SCIEZKI_A193=missing path
+DB_TRWA_INNE_SKANOWANIE_2A03=another scan is in progress
+DB_AKTYWNE_POROWNANIE_PROJEKTOW_8E61=project comparison is active
+DB_OTWIERAM_ISTNIEJACY_PROJEKT_PRZEZ_JEGO_P_2D4B=opening the existing project (via its BIN file); analysis in progress — check project_summary
+DB_UTWORZONO_NOWY_PROJEKT_Z_PLIKU_ANALIZA_E_C78C=a new project was created from the file; ECU analysis in progress — check project_summary / ecu_info, detect maps with run_detection
+DB_ANALIZA_W_TOKU_SPRAWDZ_PROJECT_SUMMARY_4F73=analysis in progress — check project_summary
+DB_TOKEN_NIE_NALEZY_DO_TEGO_POLACZENIA_6074=the token does not belong to this connection
+DB_TRYB_TYLKO_ODCZYT_BRAK_LICENCJI_MCP_ZMIA_25AA=Read-only mode: no MCP license — changing maps is disabled; activate or order a license (Add-ons → MCP → License, “Order license” button)
+DB_UZYCIE_ADDRESS_ROWS_COLS_TYPE_NAME_658F=usage: address rows cols [type] [name]
+DB_ZLE_WYMIARY_1_1024_A141=invalid size (1..1024)
+DB_NIE_DODANO_MAPY_7699=the map was not added
+DB_BRAK_MAPY_52CE=map missing
+DB_NIE_ZAPISANO_WLASCIWOSCI_1F4D=properties were not saved
+DB_BEZ_ZMIAN_WARTOSCI_JUZ_TAKIE_SAME_A2D4=no change (values already the same)
+DB_UZYCIE_MAP_CODE_9E64=usage: <map> <code>
+DB_NIEZNANY_KOD_KATEGORII_S_DOZWOLONE_KODY_N_1209=unknown category code '%s' — allowed codes: naming_hints / category_info (e.g. TORQUE_LIMITER, BOOST_TARGET)
+
+# ── NOWE (dopisane przez addon_lang_tool.py sync — przetłumacz i przenieś do właściwej sekcji) ──
+DB_PUSTY_TEKST_E302=empty text
+
+# ── NOWE (dopisane przez addon_lang_tool.py sync — przetłumacz i przenieś do właściwej sekcji) ──
+API_74=  mpd.allow_overlap(true)  write into axis/data bytes of ANOTHER map (rejected with an error by default); returns the previous state
+DB_ZAPIS_ODRZUCONY_ADRES_0X_S_TO_OS_S_MAPY_S_34AB=write rejected: address 0x%s is axis %s of map '%s' @%s — another map reads these bytes as an axis (deliberately: allow_overlap)
+DB_ZAPIS_ODRZUCONY_ADRES_0X_S_NALEZY_TEZ_DO_F34B=write rejected: address 0x%s also belongs to the data of map '%s' @%s (overlapping maps; deliberately: allow_overlap)
+
+# ── NOWE (dopisane przez addon_lang_tool.py sync — przetłumacz i przenieś do właściwej sekcji) ──
+DB_NIEDOZWOLONE_ZNAKI_STERUJACE_W_ARGUMENTA_9DA0=control characters are not allowed in arguments
+LUA_NIEDOZWOLONE_ZNAKI_STERUJACE_W_NAZWIE_MA_5289=control characters are not allowed in the map name
+
+# ── I: detekcja w zakresie adresów (detect_*), cofanie dodanych map ──
+DB_MAPY_OPERACJI_JUZ_USUNIETE_ALBO_ZMIENION_A756=maps of the operation already removed or changed — nothing to do
+DB_ZAPYTANIE_NIEDOZWOLONE_DLA_MODULU_C43E=query not allowed for the module
+LUA_NIEDOSTEPNE_W_SKRYPTACH_LUA_3094=not available in Lua scripts
+DB_TRWA_DETEKCJA_SPROBUJ_PO_JEJ_ZAKONCZENIU_0862=detection in progress — try again when it finishes
+DB_MAPA_S_POZA_PLIKIEM_3B4E=map @%s outside the file
+DB_POD_ADRESEM_S_JEST_JUZ_MAPA_W_PROJEKCIE_5C5A=there is already a map at @%s in the project
+DB_BRAK_MAP_DO_DODANIA_WSZYSTKIE_POMINIETE_E52C=no maps to add (all skipped)
+DB_NIE_DODANO_MAP_F63B=no maps added
+
+
+DB_NARZEDZIE_DEWELOPERSKIE_NIEDOSTEPNE_W_TE_A47A=developer tool — not available in this version
+DB_LIMIT_PELNYCH_DETEKCJI_NA_GODZINE_WYCZER_6FD3=hourly limit of full detections reached
+DB_TRWA_INNA_PELNA_DETEKCJA_SPRAWDZ_DETECT_S_CE9D=another full detection is running — check detect_status
+DB_PELNA_DETEKCJA_W_TLE_SPRAWDZAJ_DETECT_ST_3E5E=full detection running in the background — poll detect_status, then repeat the query
+DB_LIMIT_ZAPYTAN_DETEKCJI_NA_MINUTE_ZWOLNIJ_B41F=detection query limit per minute reached — slow down
+DB_ZLE_ARGUMENTY_OCZEKIWANO_OBIEKTU_JSON_1C2C=bad arguments (JSON object expected)
+DB_BRAK_POLA_SET_NAZWA_WARTOSC_797E=missing field set {name: value}
+DB_NIEZNANE_POKRETLO_ALBO_WARTOSC_POZA_ZAKR_D03D=unknown knob or value out of range: %s
+DB_PODAJ_ZAKRES_START_END_HEX_END_START_6714=give the range start/end (hex, end > start)
+DB_ZAKRES_POZA_PLIKIEM_9B71=range outside the file
+DB_ZAKRES_ZA_DUZY_LIMIT_D_KIB_NA_WYWOLANIE_595C=range too large (limit %d KiB per call)
+DB_BRAK_WYNIKU_PELNEJ_DETEKCJI_POWTORZ_92AD=no full detection result — repeat
+DB_LIMIT_WYJASNIEN_NA_MINUTE_ZWOLNIJ_8BBF=explanation limit per minute reached — slow down
+DB_PODAJ_ADDRESS_ALBO_MAP_7C65=give address or map
+DB_OKNO_ZA_DUZE_LIMIT_D_B_98C1=window too large (limit %d B)
+DB_EXPECTED_PROJECT_LIST_C869=expected: project|list
+DB_NIEZNANE_ZAPYTANIE_DETEKCJI_5973=unknown detection query
+DB_PODAJ_INDICES_POZYCJE_Z_LISTY_CANDIDATES_95E8=give indices (positions in the candidates list)
+DB_NIEZNANY_ALBO_NIEAKTUALNY_RESULTHASH_WYK_BE1B=unknown or outdated resultHash — run detect_range again
+DB_INDEKS_POZA_LISTA_KANDYDATOW_D_0E5C=index outside the candidate list: %d
+DB_PODAJ_FROM_INDICES_ALBO_ITEMS_CC9F=give from+indices or items
+DB_ZLA_GEOMETRIA_MAPY_ADDRESS_ROWS_COLS_1_1_0566=bad map geometry (address, rows/cols 1..1024, elem 1|2|4)
+DB_BRAK_MAP_DO_DODANIA_A0F8=no maps to add
+DB_NAJWYZEJ_200_MAP_NA_WYWOLANIE_3B4E=at most 200 maps per call
+
+# ── NOWE (dopisane przez addon_lang_tool.py sync — przetłumacz i przenieś do właściwej sekcji) ──
+DB_TARGET_DETECTION_ACTIVE_2A68=target: detection|active
