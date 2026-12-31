@@ -1,5 +1,5 @@
 {
-  "version": "0.1.2",
+  "version": "0.1.3",
   "files": [
     {
       "path": "data/patterns_dll/6HP26A.dll",
@@ -1103,8 +1103,8 @@
     },
     {
       "path": "lua/lua_engine.pak",
-      "sha256": "377e8ad38ab49d2fdb67d4b5312d173bb438885415b7a6e1aebea66e8482aa66",
-      "size": 383260
+      "sha256": "f0830751c792bbcbba32c46f4eb18e722afa5f6456d6f1dc2b9b76eca29fc12e",
+      "size": 385632
     },
     {
       "path": "lua/user_messages/english.lang",
@@ -1123,8 +1123,8 @@
     },
     {
       "path": "mcp/mcp_server.pak",
-      "sha256": "a02da8a5cccff97c16a8fd6c7759eb527baff5ca132475f4b603858fc978cd80",
-      "size": 469160
+      "sha256": "7ae786846af66b7197708454edced701659f108e2e351cd1e48428bc4f2e4e14",
+      "size": 471144
     },
     {
       "path": "mcp/user_messages/english.lang",
@@ -1177,6 +1177,6 @@
       "size": 5634945
     }
   ],
-  "files_digest": "52f2577bfd531512ac990c5441d177c42ca11f0ec5c69022f94a59b4434ac3ca",
-  "sig": "Awf0TDKyiupjImF0es+ejm0OCjk1d2nkcKMrLNUjNtMDUrXMEHiU+RYvLVUlA1nTEOj9TxDrPF36wD9NigzIaw=="
+  "files_digest": "521d0cc12f154514dc4231364a4dc9e419162a98dc58fdbbdc10aab9241a1063",
+  "sig": "Mb8VyZg2258+LtzSPLJiAi9aKOi+qu86YeHaZbdGedOB7rFX5YOZa1Bpd2vsX4o6OKSoRDjui6FYO5zcLlRypQ=="
 }
